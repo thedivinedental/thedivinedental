@@ -131,9 +131,12 @@ footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:22px 14px;font
 </div>
 
 <script>
+function getToday(){var d=new Date();var y=d.getFullYear();var m=('0'+(d.getMonth()+1)).slice(-2);var day=('0'+d.getDate()).slice(-2);return y+'-'+m+'-'+day}
+function setTodayDate(){var t=getToday();var el=document.getElementById('bDate');if(el){el.value=t;el.min=t}}
 function show(id,btn){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');window.scrollTo(0,0)}
-function openBooking(t){document.getElementById('bookingPopup').classList.add('open');var s=document.getElementById('bTreat');for(var i=0;i<s.options.length;i++){if(s.options[i].text==t){s.selectedIndex=i;break}}if(t)document.getElementById('bTreat').value=t;document.getElementById('bName').focus()}
+function openBooking(t){setTodayDate();document.getElementById('bookingPopup').classList.add('open');var s=document.getElementById('bTreat');for(var i=0;i<s.options.length;i++){if(s.options[i].text==t){s.selectedIndex=i;break}}if(t)document.getElementById('bTreat').value=t;document.getElementById('bName').focus()}
 function closeBooking(){document.getElementById('bookingPopup').classList.remove('open')}
-function bookNow(e){e.preventDefault();var t=document.getElementById('bTreat').value;var n=document.getElementById('bName').value;var p=document.getElementById('bPhone').value;var d=document.getElementById('bDate').value||'As soon as possible';var tm=document.getElementById('bTime').value;var msg='Hello Doctor! 🙏%0A%0AI Want To Book An Appointment.%0A%0A🦷 Treatment: '+encodeURIComponent(t)+'%0A👤 Name: '+encodeURIComponent(n)+'%0A📞 Mobile: '+encodeURIComponent(p)+'%0A📅 Date: '+encodeURIComponent(d)+'%0A⏰ Time: '+encodeURIComponent(tm)+'%0A%0A- Booking From Website';window.open('https://wa.me/919311131744?text='+msg,'_blank');closeBooking();}
+function bookNow(e){e.preventDefault();var t=document.getElementById('bTreat').value;var n=document.getElementById('bName').value;var p=document.getElementById('bPhone').value;var d=document.getElementById('bDate').value||getToday();var tm=document.getElementById('bTime').value;var msg='Hello Doctor! 🙏%0A%0AI Want To Book An Appointment.%0A%0A🦷 Treatment: '+encodeURIComponent(t)+'%0A👤 Name: '+encodeURIComponent(n)+'%0A📞 Mobile: '+encodeURIComponent(p)+'%0A📅 Date: '+encodeURIComponent(d)+'%0A⏰ Time: '+encodeURIComponent(tm)+'%0A%0A- Booking From Website';window.open('https://wa.me/919311131744?text='+msg,'_blank');closeBooking();}
+setTodayDate();
 </script>
 </body></html>
