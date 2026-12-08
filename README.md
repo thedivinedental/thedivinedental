@@ -1,16 +1,17 @@
-## Hi there 👋
+# THE DIVINE DENTAL - By Dr. Nandlal Jha
 
-<!--
-**thedivinedental/thedivinedental** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+आपका भरोसा, हमारा दायित्व
 
-Here are some ideas to get you started:
+Painless • Honest • Affordable Dentistry in Sant Nagar, New Delhi.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Website:** https://thedivinedental.github.io/thedivinedental/
+
+**Doctor:** Dr. Nand Lal Jha - BDS, MPMSU | Regd. No: 11453/A
+**Address:** 424 Sant Nagar, ISKCON Road, New Delhi - 110065
+**Timings:** 10 AM - 06 PM
+**Call / WhatsApp:** 93111 31744 | 91556 27744
+
+**Treatments:** Painless Root Canal, Dental Implant, Braces & Clear Aligners, Teeth Whitening, Kids Dentistry, Crown, Denture, Wisdom Tooth, Gum Treatment, Smile Designing
+
+**Instagram:** https://www.instagram.com/i_njha_23
+**Facebook:** https://www.facebook.com/100007965462862
