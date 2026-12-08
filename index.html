@@ -10,9 +10,9 @@
 body{background:#f1f5f9;color:#0f172a;line-height:1.6}
 .page{display:none;max-width:1000px;margin:auto}.page.active{display:block}
 .hero{background:linear-gradient(135deg,#0f172a,#0f766e 60%,#b45309);color:#fff;padding:28px 16px 32px;text-align:center;border-radius:0 0 28px 28px}
-.clinicname{font-size:36px;font-weight:900;letter-spacing:1px;line-height:1.1}.clinicname span{color:#fde68a}.tagline{font-size:14px;letter-spacing:3px;color:#fde68a;font-weight:800;margin:6px 0}.tagline2{font-size:13px;color:#ccfbf1}
+.clinicname{font-size:36px;font-weight:900;letter-spacing:1px;line-height:1.1}.clinicname span{color:#fde68a}.tagline{font-size:14px;letter-spacing:3px;color:#fde68a;font-weight:800;margin:6px 0}.tagline2{font-size:13px;color:#ccfbf1}.hindi-line{font-size:16px;color:#fff;font-weight:800;margin:6px 0}
 .bigimg{width:100%;height:auto;object-fit:contain;border-radius:20px;border:3px solid #ffffff66;margin:14px 0}
-.btn{padding:13px 20px;border-radius:50px;font-weight:800;display:inline-block;margin:4px;cursor:pointer;border:0}.white{background:#fff;color:#0f766e}.gold{background:#f59e0b;color:#fff}.teal{background:#0f766e;color:#fff}
+.btn{padding:13px 20px;border-radius:50px;font-weight:800;display:inline-block;margin:4px;cursor:pointer;border:0;text-decoration:none}.white{background:#fff;color:#0f766e}.gold{background:#f59e0b;color:#fff}.teal{background:#0f766e;color:#fff}
 .sec{padding:24px 16px}.sec h2{text-align:center;color:#0f766e;font-size:24px}.sub{text-align:center;color:#64748b;font-size:14px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.card{background:#fff;padding:16px;border-radius:18px;box-shadow:0 4px 16px rgba(0,0,0,.06);text-align:center}
 .card h3{font-size:16px;margin:8px 0 4px}.card p{font-size:13px;color:#64748b}
@@ -28,43 +28,119 @@ footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:22px 14px;font
 .map{width:100%;height:300px;border:0;border-radius:16px}
 .popup{position:fixed;top:0;left:0;right:0;bottom:0;background:#000000aa;display:none;align-items:center;justify-content:center;z-index:200;padding:16px}.popup-box{background:#fff;border-radius:20px;padding:22px;max-width:420px;width:100%;text-align:center}
 .gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gallery figure{background:#fff;border-radius:16px;overflow:hidden}.gallery img{height:180px;object-fit:cover}.gallery figcaption{padding:8px;font-size:12px;font-weight:800;text-align:center}
-@media(min-width:700px){.grid{grid-template-columns:1fr 1fr 1fr}.hero h1{font-size:46px}.clinicname{font-size:40px}.gallery{grid-template-columns:1fr 1fr 1fr 1fr}}
+.price-table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;font-size:14px}.price-table th{background:#0f766e;color:#fff;padding:12px;text-align:left}.price-table td{padding:11px 12px;border-bottom:1px solid #eee}.price-table tr:last-child td{border:0}
+.about-grid{display:grid;grid-template-columns:1fr;gap:14px}.about-grid img{max-width:320px;margin:auto}
+.career-card{background:#fff7ed;border:1px dashed #f59e0b;border-radius:16px;padding:16px;margin:10px 0}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr 1fr}.hero h1{font-size:46px}.clinicname{font-size:40px}.gallery{grid-template-columns:1fr 1fr 1fr 1fr}.about-grid{grid-template-columns:320px 1fr}}
 </style>
 </head>
 <body>
 
-<!-- HOME PAGE -->
+<!-- HOME -->
 <div class="page active" id="home">
 <div class="hero">
 <div class="clinicname">THE <span>DIVINE</span> DENTAL</div>
+<div class="hindi-line">आपका भरोसा, हमारा दायित्व</div>
 <div class="tagline">YOUR TRUST • OUR RESPONSIBILITY</div>
 <div class="tagline2">Dr. Nand Lal Jha • BDS - MPMSU • Regd. No: 11453/A</div>
 <img class="bigimg" src="doctor.jpg" alt="Dr. Nand Lal Jha - The Divine Dental">
 <h1 style="font-size:28px;line-height:1.2">Tooth Pain or a Perfect Smile,<br>One Trusted Destination.</h1>
 <p style="color:#ccfbf1;font-size:14px;margin:10px 0">Painless • Honest • Affordable Dentistry in Sant Nagar, New Delhi.<br>We explain first, then treat - without pain and without fear.</p>
-<a class="btn white" href="#book" onclick="showPage('book')">📅 Book Appointment</a>
-<a class="btn gold" href="https://wa.me/919311131744?text=Hello%20Doctor,%20I%20would%20like%20to%20book%20an%20appointment">💬 WhatsApp</a>
-<a class="btn teal" href="tel:+919311131744" style="background:#fff;color:#0f766e">📞 93111 31744</a>
+<a class="btn white" href="#book" onclick="showPage('book')">Book Appointment</a>
+<a class="btn gold" href="https://wa.me/919311131744?text=Hello%20Doctor,%20I%20would%20like%20to%20book%20an%20appointment">WhatsApp</a>
+<a class="btn teal" href="tel:+919311131744" style="background:#fff;color:#0f766e">93111 31744</a>
 <div class="social">
-<a href="#treatments" onclick="showPage('home')">Treatments</a>
-<a href="#gallery" onclick="showPage('home')">Gallery</a>
-<a href="#faq" onclick="showPage('home')">FAQ</a>
+<a href="https://www.facebook.com/100007965462862" target="_blank">Facebook</a>
+<a href="https://www.instagram.com/dentodoctor_" target="_blank">Instagram</a>
+<a href="https://www.youtube.com/@thedivinedental" target="_blank">YouTube</a>
+<a href="https://www.google.com/maps/search/?api=1&query=The+Divine+Dental+Sant+Nagar+New+Delhi" target="_blank">Google Reviews</a>
+<a href="https://wa.me/919311131744" target="_blank">WhatsApp</a>
 </div>
 </div>
 
-<div class="sec" id="treatments">
-<h2>Our Treatments</h2><p class="sub">Select your treatment - enquire directly on WhatsApp.</p><br>
-<div class="grid">
-<div class="card"><div style="font-size:30px">🦷</div><h3>Painless Root Canal</h3><p>Single Visit Possible. Painless treatment.</p><a class="btn teal" href="https://wa.me/919311131744?text=Hello,%20I%20want%20Painless%20Root%20Canal">Enquire →</a></div>
-<div class="card"><div style="font-size:30px">✨</div><h3>Teeth Cleaning & Scaling</h3><p>Removes tartar, stains and bad breath.</p><a class="btn teal" href="https://wa.me/919311131744?text=Hello,%20I%20want%20Teeth%20Cleaning">Enquire →</a></div>
-<div class="card"><div style="font-size:30px">🦾</div><h3>Dental Implants</h3><p>Permanent, natural-feeling solution.</p><a class="btn teal" href="https://wa.me/919311131744?text=Hello,%20I%20want%20Dental%20Implant">Enquire →</a></div>
-<div class="card"><div style="font-size:30px">😁</div><h3>Braces & Aligners</h3><p>Straighten teeth. Clear Aligners available.</p><a class="btn teal" href="https://wa.me/919311131744?text=Hello,%20I%20want%20Braces%20Aligners">Enquire →</a></div>
-<div class="card"><div style="font-size:30px">🤍</div><h3>Teeth Whitening</h3><p>Visible shine in one visit. Safe.</p><a class="btn teal" href="https://wa.me/919311131744?text=Hello,%20I%20want%20Teeth%20Whitening">Enquire →</a></div>
-<div class="card"><div style="font-size:30px">👶</div><h3>Kids Dentistry</h3><p>Fear-free, friendly treatment for children.</p><a class="btn teal" href="https://wa.me/919311131744?text=Hello,%20I%20want%20Kids%20Dentistry">Enquire →</a></div>
-<div class="card"><div style="font-size:30px">🦷</div><h3>Wisdom Tooth</h3><p>Safe and gentle extraction.</p><a class="btn teal" href="https://wa.me/919311131744?text=Hello,%20I%20want%20Wisdom%20Tooth">Enquire →</a></div>
-<div class="card"><div style="font-size:30px">🌿</div><h3>Gum Treatment</h3><p>Bleeding gums, swelling and pyorrhea.</p><a class="btn teal" href="https://wa.me/919311131744?text=Hello,%20I%20want%20Gum%20Treatment">Enquire →</a></div>
-<div class="card"><div style="font-size:30px">😊</div><h3>Smile Designing</h3><p>Smile plan for your face.</p><a class="btn teal" href="https://wa.me/919311131744?text=Hello,%20I%20want%20Smile%20Designing">Enquire →</a></div>
+<!-- ABOUT DR JHA -->
+<div class="sec"><h2>About Dr. Nand Lal Jha</h2><p class="sub">The doctor you will meet on every visit.</p><br>
+<div class="about-grid">
+<img src="doctor.jpg" alt="Dr. Nand Lal Jha">
+<div class="docbox" style="text-align:left">
+<h3>Dr. Nand Lal Jha - BDS, MPMSU</h3>
+<p style="font-size:14px;color:#475569;margin-top:8px">Dr. Nand Lal Jha is the founder and chief dental surgeon at The Divine Dental, Sant Nagar, New Delhi. His philosophy is simple - <b>first remove the fear, then remove the pain.</b></p>
+<ul style="font-size:14px;margin:10px 0 0 18px;line-height:1.8">
+<li><b>Education:</b> BDS - MPMSU</li>
+<li><b>Registration:</b> Regd. No: 11453/A</li>
+<li><b>Expertise:</b> Painless Root Canal, Dental Implants, Braces & Aligners, Smile Designing, Kids Dentistry</li>
+<li><b>Approach:</b> One doctor, complete attention. Every patient gets a clear plan and honest cost before treatment.</li>
+<li><b>Clinic:</b> Modern setup, high-class sterilization, comfortable and hygienic environment.</li>
+</ul>
+<a class="btn teal" href="https://wa.me/919311131744?text=Hello%20Doctor,%20I%20want%20to%20consult">Consult Dr. Jha →</a>
 </div>
+</div>
+</div>
+
+<!-- CLEAR ALIGNER - US + INDIAN -->
+<div class="sec" style="padding-top:0">
+<div class="box" style="background:linear-gradient(135deg,#0f172a,#0f766e 60%,#b45309);text-align:left">
+<div style="display:inline-block;background:#f59e0b;color:#fff;font-size:11px;font-weight:900;padding:5px 10px;border-radius:999px;letter-spacing:1px">US BASED + INDIAN BRAND • CLEAR ALIGNERS</div>
+<h2 style="text-align:left;margin-top:10px">Do You Want Clear Aligners?</h2>
+<p style="color:#ccfbf1;font-size:14px">Straighten Your Teeth Without Wires - With <b>US Based & Indian Brand Clear Aligners.</b><br>We deal in both US and Indian brands.</p>
+<div style="display:grid;gap:8px;margin:14px 0">
+<div style="background:rgba(255,255,255,.12);padding:10px 12px;border-radius:12px">✅ <b>1. Transparent</b> - Almost invisible, no one will notice you are wearing them</div>
+<div style="background:rgba(255,255,255,.12);padding:10px 12px;border-radius:12px">✅ <b>2. Transparent & Removable</b> - Eat, brush and clean easily, remove anytime</div>
+<div style="background:rgba(255,255,255,.12);padding:10px 12px;border-radius:12px">✅ <b>3. Transparent & Comfortable</b> - No wires, no cuts, smooth and pain-free</div>
+</div>
+<div style="background:#fff;border-radius:14px;padding:12px;color:#0f172a;font-size:13px">
+<b>Honest Advice, Always:</b> What is best for you - US Brand or Indian Brand - will be given as <b>honest advice after consultation</b>, based on your teeth, your budget and your treatment time. No pressure, no selling. Only what is right for you.
+</div>
+<p style="font-size:13px;color:#fef9c3;margin-top:10px">US & Indian Brands Available | Digital 3D Scan & Planning | For Kids & Adults</p>
+<div style="margin-top:12px"><a class="btn gold" href="#book" onclick="bookFor('Clear Aligners')">Get My Free Aligner Consultation →</a>
+<a class="btn white" href="https://wa.me/919311131744?text=Hello,%20I%20want%20Clear%20Aligners%20Consultation">Ask on WhatsApp</a></div>
+</div>
+</div>
+
+<!-- ALL 14 TREATMENTS -->
+<div class="sec" id="treatments">
+<h2>Our Treatments - All 14 Services</h2><p class="sub">Click on any treatment - it will open Book Appointment for that exact problem.</p><br>
+<div class="grid">
+<div class="card"><div style="font-size:30px">🤍</div><h3>Teeth Whitening</h3><p>Removes tea, coffee and tobacco stains. Get a white, bright smile in just 1 visit. Safe for enamel.</p><a class="btn teal" href="#book" onclick="bookFor('Teeth Whitening')">Book for Whitening →</a></div>
+<div class="card"><div style="font-size:30px">🦷</div><h3>Root Canal Treatment</h3><p>Painless single-visit RCT. Saves your natural tooth and removes pain permanently. No fear, no pain.</p><a class="btn teal" href="#book" onclick="bookFor('Painless Root Canal')">Book for Root Canal →</a></div>
+<div class="card"><div style="font-size:30px">🦾</div><h3>Dental Implant</h3><p>Permanent solution for a missing tooth. Looks and feels just like your natural tooth. Eat anything with confidence.</p><a class="btn teal" href="#book" onclick="bookFor('Dental Implant')">Book for Implant →</a></div>
+<div class="card"><div style="font-size:30px">😁</div><h3>Braces & Aligners</h3><p>Straighten crooked teeth. Classic Braces or Transparent Clear Aligners - almost invisible, removable and comfortable.</p><a class="btn teal" href="#book" onclick="bookFor('Braces / Aligners')">Book for Braces →</a></div>
+<div class="card"><div style="font-size:30px">✨</div><h3>Scaling & Cleaning</h3><p>Removes tartar, stains and bad breath. Keeps gums healthy and strong. Recommended every 6 months.</p><a class="btn teal" href="#book" onclick="bookFor('Teeth Cleaning & Scaling')">Book for Cleaning →</a></div>
+<div class="card"><div style="font-size:30px">🦷</div><h3>Tooth Extraction</h3><p>Painless and safe removal of a damaged tooth. Complete after-care guidance for fast healing.</p><a class="btn teal" href="#book" onclick="bookFor('Toothache / Emergency')">Book for Extraction →</a></div>
+<div class="card"><div style="font-size:30px">👑</div><h3>Crown & Bridge</h3><p>Strong ceramic / zirconia crown for a broken tooth. Bridge replaces a missing tooth with natural look.</p><a class="btn teal" href="#book" onclick="bookFor('Denture / Crown & Bridge')">Book for Crown →</a></div>
+<div class="card"><div style="font-size:30px">🦷</div><h3>Wisdom Tooth Extraction</h3><p>Impacted wisdom tooth causes swelling and pain. Safe, painless extraction with complete care.</p><a class="btn teal" href="#book" onclick="bookFor('Wisdom Tooth')">Book for Wisdom Tooth →</a></div>
+<div class="card"><div style="font-size:30px">👶</div><h3>Paediatric Dentistry / Kids Dentistry</h3><p>Fear-free treatment for children. First friendship, then check-up. Milk teeth care, fluoride and sealants.</p><a class="btn teal" href="#book" onclick="bookFor('Kids Dentistry')">Book for Kids →</a></div>
+<div class="card"><div style="font-size:30px">🌿</div><h3>Gum Treatment</h3><p>Treatment for bleeding gums, swelling and pyorrhea. Healthy gums mean strong teeth for life.</p><a class="btn teal" href="#book" onclick="bookFor('Gum Treatment')">Book for Gum →</a></div>
+<div class="card"><div style="font-size:30px">😊</div><h3>Smile Designing</h3><p>Complete smile makeover - whitening, veneers and shaping - designed for your face and personality.</p><a class="btn teal" href="#book" onclick="bookFor('Smile Designing')">Book for Smile →</a></div>
+<div class="card"><div style="font-size:30px">🦷</div><h3>Dentures</h3><p>Comfortable, natural-looking dentures for missing teeth. Eat, speak and smile with confidence again.</p><a class="btn teal" href="#book" onclick="bookFor('Denture / Crown & Bridge')">Book for Denture →</a></div>
+<div class="card"><div style="font-size:30px">🦷</div><h3>Cavity Filling</h3><p>Tooth-coloured filling for cavities. Stops pain and decay. Quick, painless and long-lasting.</p><a class="btn teal" href="#book" onclick="bookFor('Cavity Filling')">Book for Filling →</a></div>
+<div class="card"><div style="font-size:30px">❄️</div><h3>Sensitivity Treatment</h3><p>Pain on cold, hot or sweet food? Sensitivity treatment protects enamel and gives instant relief.</p><a class="btn teal" href="#book" onclick="bookFor('Sensitivity Treatment')">Book for Sensitivity →</a></div>
+</div>
+</div>
+
+<!-- PRICE LIST -->
+<div class="sec" id="pricing">
+<h2>Treatment Price List</h2><p class="sub">Transparent pricing. Final cost depends on your case - confirmed after check-up. No hidden charges.</p><br>
+<table class="price-table">
+<tr><th>Treatment</th><th>Starting From</th></tr>
+<tr><td>General Consultation & Check-up</td><td><b>₹200</b></td></tr>
+<tr><td>Teeth Cleaning & Scaling / Polishing</td><td><b>₹1,499</b></td></tr>
+<tr><td>Tooth Coloured Filling (Per Tooth)</td><td><b>₹800</b></td></tr>
+<tr><td>Painless Root Canal - Single Visit (Per Tooth)</td><td><b>₹3,500</b></td></tr>
+<tr><td>Crown - Ceramic / Zirconia (Per Tooth)</td><td><b>₹5,000</b></td></tr>
+<tr><td>Teeth Whitening - Single Visit</td><td><b>₹5,999</b></td></tr>
+<tr><td>Tooth Extraction - Painless</td><td><b>₹1,000</b></td></tr>
+<tr><td>Wisdom Tooth Extraction</td><td><b>₹2,500</b></td></tr>
+<tr><td>Gum Treatment / Deep Cleaning</td><td><b>₹2,500</b></td></tr>
+<tr><td>Complete Denture (Per Arch)</td><td><b>₹12,000</b></td></tr>
+<tr><td>Dental Implant (Per Implant + Crown)</td><td><b>₹25,000</b></td></tr>
+<tr><td>Braces - Metal (Full Treatment)</td><td><b>₹25,000</b></td></tr>
+<tr><td>Clear Aligners (Full Treatment)</td><td><b>₹55,000</b></td></tr>
+<tr><td>Kids Dentistry - Fluoride / Sealant</td><td><b>₹800</b></td></tr>
+<tr><td>Smile Designing - Consultation</td><td><b>Free with Treatment</b></td></tr>
+</table>
+<p style="text-align:center;font-size:12px;color:#64748b;margin-top:10px">* Prices are starting prices. Your exact plan and cost will be explained before treatment begins. Please confirm your final price on WhatsApp / Call - 93111 31744.</p>
+<div style="text-align:center;margin-top:12px"><a class="btn gold" href="https://wa.me/919311131744?text=Hello,%20please%20share%20my%20treatment%20cost">Get My Exact Cost on WhatsApp →</a></div>
 </div>
 
 <div class="sec"><div class="box">
@@ -73,26 +149,20 @@ footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:22px 14px;font
 <p>✔️ Painless Approach - Gentle technique, less pain<br>✔️ High-Class Sterilization - Sterilized instruments for every patient<br>✔️ Honest Pricing - Complete cost explained before treatment<br>✔️ One Doctor, Complete Attention - Dr. Nand Lal Jha on every visit</p>
 </div></div>
 
-<div class="sec"><div class="docbox">
-<img src="doctor.jpg" alt="Dr. Nand Lal Jha" style="max-width:280px">
-<h2 style="margin-top:10px">Meet Your Doctor</h2>
-<h3>Dr. Nand Lal Jha</h3>
-<p style="color:#64748b;font-size:14px">BDS - MPMSU • Dental Surgeon<br>Regd. No: 11453/A<br>10 AM - 06 PM | Sant Nagar, New Delhi</p>
-<a class="btn teal" href="https://wa.me/919311131744?text=Hello%20Doctor">Ask Doctor →</a>
-</div></div>
-
+<!-- GALLERY - CAPTIONS MATCHED WITH PHOTOS -->
 <div class="sec" id="gallery">
 <h2>Our Clinic Gallery</h2><p class="sub">Clean, modern and comfortable - take a look inside.</p><br>
 <div class="gallery">
-<figure><img src="clinic2.jpg"><figcaption>Reception Area</figcaption></figure>
-<figure><img src="clinic3.jpg"><figcaption>Modern Dental Chair</figcaption></figure>
-<figure><img src="clinic4.jpg"><figcaption>Treatment Room</figcaption></figure>
-<figure><img src="clinic5.jpg"><figcaption>Sterilized Setup</figcaption></figure>
-<figure><img src="clinic6.jpg"><figcaption>Clinic Interior</figcaption></figure>
-<figure><img src="clinic7.jpg"><figcaption>Waiting Area</figcaption></figure>
-<figure><img src="clinic8.jpg"><figcaption>Dr. Nand Lal Jha at Clinic</figcaption></figure>
-<figure><img src="clinic9.jpg"><figcaption>The Divine Dental</figcaption></figure>
+<figure><img src="clinic2.jpg" alt="Clinic Entrance Outside View"><figcaption>Clinic Entrance - Outside View</figcaption></figure>
+<figure><img src="clinic3.jpg" alt="Clinic Entrance Evening View"><figcaption>Clinic Entrance - Evening View</figcaption></figure>
+<figure><img src="clinic4.jpg" alt="Street View How To Reach"><figcaption>How To Reach - Street View</figcaption></figure>
+<figure><img src="clinic5.jpg" alt="Reception Area"><figcaption>Reception Area</figcaption></figure>
+<figure><img src="clinic6.jpg" alt="Clinic Interior Treatment Setup"><figcaption>Clinic Interior</figcaption></figure>
+<figure><img src="clinic7.jpg" alt="Dr Jha At Work"><figcaption>Dr. Jha At Work</figcaption></figure>
+<figure><img src="clinic8.jpg" alt="Dr Nand Lal Jha at Clinic"><figcaption>Dr. Nand Lal Jha at Clinic</figcaption></figure>
+<figure><img src="clinic9.jpg" alt="Sterilization Equipment"><figcaption>Sterilization Equipment</figcaption></figure>
 </div>
+<p style="text-align:center;font-size:12px;color:#64748b;margin-top:10px">Gallery photos are matched with their correct captions - Entrance, Street, Reception, Interior, Doctor at Work, Sterilization.</p>
 </div>
 
 <div class="sec"><h2>What Patients Say</h2><br>
@@ -107,7 +177,7 @@ footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:22px 14px;font
 <details open><summary>1. Who is the best dentist near me in Sant Nagar?</summary><p style="font-size:13px">If you are searching for a <b>dentist near me in Sant Nagar, East of Kailash</b>, <b>The Divine Dental - Dr. Nand Lal Jha (BDS-MPMSU)</b> is near you. Painless and honest treatment at 424 Sant Nagar, ISKCON Road, New Delhi. Call - 93111 31744.</p></details>
 <details><summary>2. Does root canal treatment hurt?</summary><p style="font-size:13px">No. <b>Painless Root Canal Treatment in Delhi</b> uses modern anaesthesia and a gentle technique. In most cases, a <b>Single Visit RCT</b> is completed.</p></details>
 <details><summary>3. What is the cost of a dental implant in Delhi?</summary><p style="font-size:13px"><b>Dental Implant Cost in Delhi</b> depends on the type of implant, bone condition and crown. At The Divine Dental, the complete plan and cost are explained in advance - no hidden charges.</p></details>
-<details><summary>4. What is the difference between braces and clear aligners?</summary><p style="font-size:13px"><b>Braces in Delhi</b> are the classic method to straighten teeth, and <b>Clear Aligners in Delhi</b> are almost invisible and removable. Braces are better for children, aligners for adults.</p></details>
+<details><summary>4. What is the difference between braces and clear aligners?</summary><p style="font-size:13px"><b>Braces in Delhi</b> are the classic method to straighten teeth, and <b>Clear Aligners in Delhi</b> are almost invisible and removable.</p></details>
 <details><summary>5. Is teeth whitening safe? How soon will I see results?</summary><p style="font-size:13px">Yes, <b>Teeth Whitening in Delhi</b> at a clinic is safe and does not damage enamel. A visible difference is seen in <b>one visit</b>.</p></details>
 <details><summary>6. Can I get an appointment today?</summary><p style="font-size:13px">Yes, for <b>toothache / dental emergency in Sant Nagar</b>, we try to see you on the same day. Call / WhatsApp on <b>93111 31744 or 91556 27744</b>. Timings - <b>10 AM - 06 PM</b>.</p></details>
 <details><summary>7. When should my child first visit a dentist?</summary><p style="font-size:13px">As soon as the first tooth appears, or by one year of age. <b>Kids Dentist in Delhi - Dr. Nand Lal Jha</b> examines children in a fear-free manner.</p></details>
@@ -116,15 +186,34 @@ footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:22px 14px;font
 <details><summary>10. Where is The Divine Dental clinic located?</summary><p style="font-size:13px"><b>Best Dental Clinic in Sant Nagar, New Delhi - The Divine Dental</b> is at: <b>424 Sant Nagar, Near Community Hall, Opp. Govt. Secondary Boy School, ISKCON Road, New Delhi - 110065</b>. Search <b>"The Divine Dental Sant Nagar"</b> on Google Maps or call - 93111 31744.</p></details>
 </div>
 
+<!-- CAREER -->
+<div class="sec" id="career">
+<h2>Career - Join Our Team</h2><p class="sub">Want to learn and grow with The Divine Dental?</p><br>
+<div class="career-card"><b>Dental Assistant</b><br><span style="font-size:13px;color:#475569">Full-time • Sant Nagar, New Delhi • Freshers can apply. Training will be provided by Dr. Jha.</span><br><span style="font-size:13px"><b>Salary:</b> As Per Experience</span><br><a class="btn teal" href="https://wa.me/919311131744?text=Hello,%20I%20want%20to%20apply%20for%20Dental%20Assistant%20at%20The%20Divine%20Dental">Apply on WhatsApp →</a></div>
+<div class="career-card"><b>Receptionist / Front Desk</b><br><span style="font-size:13px;color:#475569">Full-time • Good communication in Hindi & English required. Appointment & patient handling.</span><br><span style="font-size:13px"><b>Salary:</b> As Per Experience</span><br><a class="btn teal" href="https://wa.me/919311131744?text=Hello,%20I%20want%20to%20apply%20for%20Receptionist%20at%20The%20Divine%20Dental">Apply on WhatsApp →</a></div>
+<div class="career-card"><b>Dental Intern / Observer</b><br><span style="font-size:13px;color:#475569">For BDS students / fresh graduates. Learn painless RCT, implant assistance and patient handling.</span><br><span style="font-size:13px"><b>Stipend / Salary:</b> As Per Experience</span><br><a class="btn teal" href="https://wa.me/919311131744?text=Hello,%20I%20want%20to%20apply%20for%20Internship%20at%20The%20Divine%20Dental">Apply on WhatsApp →</a></div>
+<div class="career-card" style="background:#ecfdf5;border-color:#0f766e"><b>Consultant Dentist</b><br><span style="font-size:13px;color:#475569">Visiting / Part-time / Full-time • BDS / MDS • For Implant, Ortho (Braces / Aligners), Endo (RCT), Pedo (Kids) specialists. Work with Dr. Nand Lal Jha at The Divine Dental, Sant Nagar.</span><br><span style="font-size:13px"><b>Charges / Salary:</b> As Per Experience & Work</span><br><span style="font-size:13px;color:#475569">Share your Speciality, Experience & Available Days on WhatsApp.</span><br><a class="btn teal" href="https://wa.me/919311131744?text=Hello,%20I%20want%20to%20apply%20as%20Consultant%20Dentist%20at%20The%20Divine%20Dental.%20My%20Speciality%20is%20:">Apply as Consultant →</a></div>
+<p style="text-align:center;font-size:12px;color:#64748b">Send your Name, Age, Experience and Photo on WhatsApp - 93111 31744</p>
+</div>
+
 <div class="sec"><h2>Visit Us</h2><p class="sub">424 Sant Nagar, Near Community Hall, Opp. Govt. Secondary Boy School, ISKCON Road, New Delhi - 110065<br>10 AM - 06 PM | 93111 31744 | 91556 27744</p><br>
 <iframe class="map" src="https://www.google.com/maps?q=The%20Divine%20Dental%20Sant%20Nagar%20New%20Delhi&output=embed"></iframe>
+<div class="social">
+<a href="https://www.facebook.com/100007965462862" target="_blank">Facebook</a>
+<a href="https://www.instagram.com/dentodoctor_" target="_blank">Instagram</a>
+<a href="https://www.youtube.com/@thedivinedental" target="_blank">YouTube</a>
+<a href="https://www.google.com/maps/search/?api=1&query=The+Divine+Dental+Sant+Nagar+New+Delhi" target="_blank">Google Business Profile</a>
+<a href="https://wa.me/919311131744" target="_blank">WhatsApp</a>
+</div>
 </div>
 
 <footer>
 <b style="color:#fff;font-size:16px">THE DIVINE DENTAL</b><br>
+<span style="font-size:14px;color:#fff">आपका भरोसा, हमारा दायित्व</span><br>
 Your Trust, Our Responsibility.<br>
 Dr. Nand Lal Jha - BDS, MPMSU | Regd. No: 11453/A<br>
 424 Sant Nagar, ISKCON Road, New Delhi - 110065<br>
+Follow Us: Facebook • Instagram • YouTube • Google Business Profile • WhatsApp<br>
 © 2026 The Divine Dental. All Rights Reserved.
 </footer>
 </div>
@@ -133,13 +222,14 @@ Dr. Nand Lal Jha - BDS, MPMSU | Regd. No: 11453/A<br>
 <div class="page" id="book">
 <div class="hero">
 <div class="clinicname">BOOK <span>APPOINTMENT</span></div>
+<div class="hindi-line">आपका भरोसा, हमारा दायित्व</div>
 <p style="color:#ccfbf1">Fill this form - it will open directly on WhatsApp.</p>
 </div>
 <div class="sec"><div class="docbox">
 <h2>Book Your Visit</h2>
 <input id="n" placeholder="Your Name *">
 <input id="m" placeholder="Mobile Number *">
-<select id="t"><option>Painless Root Canal</option><option>Teeth Cleaning & Scaling</option><option>Dental Implant</option><option>Braces / Aligners</option><option>Teeth Whitening</option><option>Kids Dentistry</option><option>Wisdom Tooth</option><option>Gum Treatment</option><option>Denture / Crown & Bridge</option><option>Toothache / Emergency</option><option>General Checkup</option></select>
+<select id="t"><option>Painless Root Canal</option><option>Teeth Cleaning & Scaling</option><option>Dental Implant</option><option>Braces / Aligners</option><option>Clear Aligners</option><option>Teeth Whitening</option><option>Kids Dentistry</option><option>Wisdom Tooth</option><option>Gum Treatment</option><option>Smile Designing</option><option>Denture / Crown & Bridge</option><option>Cavity Filling</option><option>Sensitivity Treatment</option><option>Toothache / Emergency</option><option>General Checkup</option></select>
 <textarea id="msg" rows="3" placeholder="Since when do you have pain?"></textarea>
 <button class="btn gold" style="width:100%" onclick="book()">Send on WhatsApp →</button>
 <button class="btn teal" style="width:100%;margin-top:8px" onclick="showPage('home')">← Back to Home</button>
@@ -155,6 +245,7 @@ Dr. Nand Lal Jha - BDS, MPMSU | Regd. No: 11453/A<br>
 
 <script>
 function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
+function bookFor(treatment){showPage('book');var sel=document.getElementById('t');if(sel){for(var i=0;i<sel.options.length;i++){if(sel.options[i].text.toLowerCase().indexOf(treatment.toLowerCase().split(' ')[0])!==-1||sel.options[i].text===treatment){sel.selectedIndex=i;break;}}var found=false;for(var j=0;j<sel.options.length;j++){if(sel.options[j].text===treatment)found=true;}if(!found){var o=document.createElement('option');o.text=treatment;o.selected=true;sel.add(o);sel.value=treatment;}}var msgBox=document.getElementById('msg');if(msgBox){msgBox.value='I have a problem related to '+treatment+'. Please book my appointment.';}window.scrollTo(0,0);}
 function book(){var n=document.getElementById('n').value,m=document.getElementById('m').value,t=document.getElementById('t').value,msg=document.getElementById('msg').value;if(!n||!m){alert('Please enter your Name and Mobile Number');return}var text='Hello Doctor, I am '+n+'. Mobile: '+m+'. I would like to book an appointment for '+t+'. '+msg;document.getElementById('popup').style.display='flex';window.open('https://wa.me/919311131744?text='+encodeURIComponent(text),'_blank')}
 function closePopup(){document.getElementById('popup').style.display='none'}
 </script>
