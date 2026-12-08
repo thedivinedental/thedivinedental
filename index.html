@@ -29,6 +29,7 @@ footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:22px 14px;font
 .popup{position:fixed;top:0;left:0;right:0;bottom:0;background:#000000aa;display:none;align-items:center;justify-content:center;z-index:200;padding:16px}.popup-box{background:#fff;border-radius:20px;padding:22px;max-width:420px;width:100%;text-align:center}
 .gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gallery figure{background:#fff;border-radius:16px;overflow:hidden}.gallery img{height:180px;object-fit:cover}.gallery figcaption{padding:8px;font-size:12px;font-weight:800;text-align:center}
 .price-table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;font-size:14px}.price-table th{background:#0f766e;color:#fff;padding:12px;text-align:left}.price-table td{padding:11px 12px;border-bottom:1px solid #eee}.price-table tr:last-child td{border:0}
+.bookbtn{background:#0f766e;color:#fff;padding:7px 12px;border-radius:50px;font-size:12px;font-weight:800;text-decoration:none;white-space:nowrap;display:inline-block}.bookbtn:hover{background:#f59e0b}
 .about-grid{display:grid;grid-template-columns:1fr;gap:14px}.about-grid img{max-width:320px;margin:auto}
 .career-card{background:#fff7ed;border:1px dashed #f59e0b;border-radius:16px;padding:16px;margin:10px 0}
 @media(min-width:700px){.grid{grid-template-columns:1fr 1fr 1fr}.hero h1{font-size:46px}.clinicname{font-size:40px}.gallery{grid-template-columns:1fr 1fr 1fr 1fr}.about-grid{grid-template-columns:320px 1fr}}
@@ -117,25 +118,35 @@ footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:22px 14px;font
 <div class="sec" id="pricing">
 <h2>Treatment Price List</h2><p class="sub">Transparent pricing. Final cost depends on your case - confirmed after check-up. No hidden charges.</p><br>
 <table class="price-table">
-<tr><th>Treatment</th><th>Starting From</th></tr>
-<tr><td>General Consultation & Check-up</td><td><b>₹200</b></td></tr>
-<tr><td>Teeth Cleaning & Scaling / Polishing</td><td><b>₹1,499</b></td></tr>
-<tr><td>Tooth Coloured Filling (Per Tooth)</td><td><b>₹800</b></td></tr>
-<tr><td>Painless Root Canal - Single Visit (Per Tooth)</td><td><b>₹3,500</b></td></tr>
-<tr><td>Crown - Ceramic / Zirconia (Per Tooth)</td><td><b>₹5,000</b></td></tr>
-<tr><td>Teeth Whitening - Single Visit</td><td><b>₹5,999</b></td></tr>
-<tr><td>Tooth Extraction - Painless</td><td><b>₹1,000</b></td></tr>
-<tr><td>Wisdom Tooth Extraction</td><td><b>₹2,500</b></td></tr>
-<tr><td>Gum Treatment / Deep Cleaning</td><td><b>₹2,500</b></td></tr>
-<tr><td>Complete Denture (Per Arch)</td><td><b>₹12,000</b></td></tr>
-<tr><td>Dental Implant (Per Implant + Crown)</td><td><b>₹25,000</b></td></tr>
-<tr><td>Braces - Metal (Full Treatment)</td><td><b>₹25,000</b></td></tr>
-<tr><td>Clear Aligners (Full Treatment)</td><td><b>₹55,000</b></td></tr>
-<tr><td>Kids Dentistry - Fluoride / Sealant</td><td><b>₹800</b></td></tr>
-<tr><td>Smile Designing - Consultation</td><td><b>Free with Treatment</b></td></tr>
+<tr><th>Treatment</th><th>Price</th><th>Book</th></tr>
+<tr><td>General Consultation & Check-up</td><td><b>₹200</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('General Checkup')">Book Now →</a></td></tr>
+<tr><td>Teeth Cleaning & Scaling / Polishing</td><td><b>₹1,499</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Teeth Cleaning & Scaling')">Book Now →</a></td></tr>
+<tr><td>Tooth Coloured Filling - Normal Material</td><td><b>₹1,500</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Cavity Filling')">Book Now →</a></td></tr>
+<tr><td>Tooth Coloured Filling - Light Cure</td><td><b>₹3,000</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Cavity Filling')">Book Now →</a></td></tr>
+<tr><td>Painless Root Canal - Single Visit (Per Tooth)</td><td><b>₹3,500</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Painless Root Canal')">Book Now →</a></td></tr>
+<tr><td>Crown - PFM</td><td><b>₹2,500 onwards</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Denture / Crown & Bridge')">Book Now →</a></td></tr>
+<tr><td>Crown - Zirconia</td><td><b>₹7,000 onwards</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Denture / Crown & Bridge')">Book Now →</a></td></tr>
+<tr><td>Crown - E-Max</td><td><b>₹12,000 onwards</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Denture / Crown & Bridge')">Book Now →</a></td></tr>
+<tr><td>Crown - 3M Lava</td><td><b>₹12,000 onwards</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Denture / Crown & Bridge')">Book Now →</a></td></tr>
+<tr><td>Teeth Whitening - Single Visit</td><td><b>₹5,999</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Teeth Whitening')">Book Now →</a></td></tr>
+<tr><td>Tooth Extraction - Painless</td><td><b>₹1,000</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Toothache / Emergency')">Book Now →</a></td></tr>
+<tr><td>Wisdom Tooth Extraction</td><td><b>₹5,000 onwards</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Wisdom Tooth')">Book Now →</a></td></tr>
+<tr><td>Gum Treatment / Deep Cleaning</td><td><b>₹2,500</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Gum Treatment')">Book Now →</a></td></tr>
+<tr><td>Denture - Upper Arch</td><td><b>₹25,000</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Denture / Crown & Bridge')">Book Now →</a></td></tr>
+<tr><td>Denture - Lower Arch</td><td><b>₹25,000</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Denture / Crown & Bridge')">Book Now →</a></td></tr>
+<tr><td>Complete Denture (Upper + Lower)</td><td><b>₹40,000</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Denture / Crown & Bridge')">Book Now →</a></td></tr>
+<tr><td>Dental Implant</td><td><b>₹40,000 onwards</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Dental Implant')">Book Now →</a></td></tr>
+<tr><td>Braces - Metal (Full Treatment)</td><td><b>₹25,000</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Braces / Aligners')">Book Now →</a></td></tr>
+<tr><td>Braces - Ceramic</td><td><b>₹70,000 onwards</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Braces / Aligners')">Book Now →</a></td></tr>
+<tr><td>Braces - Self Ligating</td><td><b>₹90,000 onwards</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Braces / Aligners')">Book Now →</a></td></tr>
+<tr><td>Clear Aligners</td><td><b>₹1,25,000 onwards</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Clear Aligners')">Book Now →</a></td></tr>
+<tr><td>Kids Dentistry - Fluoride / Sealant</td><td><b>₹1,500 onwards</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Kids Dentistry')">Book Now →</a></td></tr>
+<tr><td>Veneers (Per Tooth)</td><td><b>₹12,000 onwards</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Smile Designing')">Book Now →</a></td></tr>
+<tr><td>Composite Lamination (Per Tooth)</td><td><b>₹3,000 onwards</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Smile Designing')">Book Now →</a></td></tr>
+<tr><td>Smile Designing - Consultation</td><td><b>Free with Treatment</b></td><td><a class="bookbtn" href="#book" onclick="bookFor('Smile Designing')">Book Now →</a></td></tr>
 </table>
-<p style="text-align:center;font-size:12px;color:#64748b;margin-top:10px">* Prices are starting prices. Your exact plan and cost will be explained before treatment begins. Please confirm your final price on WhatsApp / Call - 93111 31744.</p>
-<div style="text-align:center;margin-top:12px"><a class="btn gold" href="https://wa.me/919311131744?text=Hello,%20please%20share%20my%20treatment%20cost">Get My Exact Cost on WhatsApp →</a></div>
+<p style="text-align:center;font-size:12px;color:#64748b;margin-top:10px">* Prices as per Dr. Nand Lal Jha. Your exact plan and cost will be explained before treatment begins.</p>
+<div style="text-align:center;margin-top:12px"><a class="btn gold" href="https://wa.me/919311131744?text=Hello,%20please%20share%20my%20best%20quotation%20for%20my%20treatment">Get My Best Quotation on WhatsApp →</a></div>
 </div>
 
 <div class="sec"><div class="box">
