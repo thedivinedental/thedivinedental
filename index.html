@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>THE DIVINE DENTAL | Dr. Nand Lal Jha | Sant Nagar, East of Kailash</title>
 <meta name="description" content="The Divine Dental - Dr. Nand Lal Jha | Painless, Honest, Affordable Dentistry in Sant Nagar, East of Kailash, New Delhi. Book 93111 31744">
+<meta name="google-site-verification" content="google1567b28969ad2c83">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
 :root{--teal:#0a7a7a;--dark:#0b2e2e;--gold:#d4a017;--light:#f6fbfb}
@@ -19,25 +20,26 @@ nav button.active,nav button:hover{background:var(--gold);color:#000;border-colo
 .page{display:none;max-width:1100px;margin:0 auto;padding:24px 18px 60px}
 .page.active{display:block}
 .hero{background:linear-gradient(135deg,#0a7a7a,#0b2e2e);color:#fff;border-radius:18px;padding:32px 22px;text-align:center;overflow:hidden}
-.welcome{font-size:56px;letter-spacing:6px;font-weight:900;color:#ffd700;line-height:1;margin-bottom:6px}
-.welcome-sub{font-size:22px;letter-spacing:2px;font-weight:700}
+.welcome{font-size:60px;letter-spacing:8px;font-weight:900;color:#ffd700;line-height:1}
+.divine-title{font-size:28px;letter-spacing:3px;font-weight:800;margin-top:8px}
 .luxury{font-size:15px;letter-spacing:3px;color:#ffe98a;margin:10px 0;text-transform:uppercase}
-.hero h1{font-size:32px;line-height:1.2;margin-top:10px} .hero h1 span{color:#ffd700}
+.hindi-line{font-size:20px;font-weight:700;margin-top:6px}
+.english-line{font-size:13px;letter-spacing:2px;opacity:.9;margin-bottom:10px}
+.hero h1{font-size:30px;line-height:1.2;margin-top:10px} .hero h1 span{color:#ffd700}
 .hero p{opacity:.9;margin:12px auto;max-width:720px}
-.hero img{width:100%;max-height:340px;object-fit:cover;border-radius:14px;margin-top:16px;border:3px solid #ffffff33}
-.btn{display:inline-block;background:var(--gold);color:#000;padding:13px 22px;border-radius:30px;font-weight:800;text-decoration:none;margin:6px}
+.hero img{width:100%;max-height:380px;object-fit:cover;border-radius:14px;margin-top:16px;border:3px solid #ffffff33}
+.btn{display:inline-block;background:var(--gold);color:#000;padding:13px 22px;border-radius:30px;font-weight:800;text-decoration:none;margin:6px;border:none;cursor:pointer}
 .btn2{background:#25D366;color:#fff}
 .card{background:#fff;border-radius:14px;padding:18px;margin:12px 0;box-shadow:0 4px 16px rgba(0,0,0,.06)}
-.card img{width:100%;height:180px;object-fit:cover;border-radius:10px;margin-bottom:10px}
+.card img{width:100%;height:190px;object-fit:cover;border-radius:10px;margin-bottom:10px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media(max-width:700px){.grid{grid-template-columns:1fr}.hero h1{font-size:26px}.welcome{font-size:38px;letter-spacing:3px}}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.hero h1{font-size:26px}.welcome{font-size:40px;letter-spacing:4px}}
 h2{color:var(--dark);margin:22px 0 10px;font-size:26px;border-left:5px solid var(--gold);padding-left:10px}
 h3{color:var(--teal);margin:8px 0 6px}
 .price-tag{display:inline-block;background:#fff3cd;color:#000;padding:6px 12px;border-radius:20px;font-weight:800;margin:8px 0}
 table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
 th,td{padding:11px 10px;border-bottom:1px solid #eee;text-align:left;font-size:14px}
 th{background:var(--dark);color:#fff}
-.badge{display:inline-block;background:#e6f7f7;color:#0a7a7a;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:700;margin:3px}
 footer{background:var(--dark);color:#fff;padding:28px 16px;margin-top:20px}
 .foot-grid{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap;justify-content:center;text-align:left;max-width:1000px;margin:0 auto}
 .foot-grid img{width:90px;height:90px;object-fit:cover;border-radius:50%;border:3px solid var(--gold);background:#fff}
@@ -49,13 +51,24 @@ footer a{color:#ffd700;text-decoration:none}
 .why-num{width:38px;height:38px;background:var(--gold);color:#000;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;flex-shrink:0}
 .why-row{display:flex;gap:12px;align-items:flex-start}
 .implant-box{background:#eefaf8;border:1px solid #ccefe9;border-radius:12px;padding:14px;margin:10px 0}
+.point-box{display:flex;gap:12px;background:#f8fffe;border:1px solid #d9f0ec;border-left:5px solid var(--gold);border-radius:12px;padding:14px;margin:10px 0;align-items:flex-start}
+.point-icon{font-size:22px}
+/* POPUP */
+.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.6);z-index:999;align-items:center;justify-content:center;padding:16px}
+.modal.open{display:flex}
+.modal-box{background:#fff;width:100%;max-width:420px;border-radius:18px;padding:22px;position:relative}
+.modal-box input,.modal-box select,.modal-box textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin:6px 0}
+.close{position:absolute;right:14px;top:10px;font-size:22px;cursor:pointer}
+/* CONTACT */
+.contact-item{display:flex;gap:14px;align-items:center;background:#fff;border-radius:14px;padding:16px;margin:10px 0;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+.contact-item .ic{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;color:#fff}
 </style>
 </head>
 <body>
 
 <header>
 <div class="logo-wrap">
-<img src="images/logo.png" alt="The Divine Dental Logo" onerror="this.src='https://via.placeholder.com/100x100?text=LOGO'">
+<img src="logo.jpg" alt="The Divine Dental Logo">
 <div><b>THE <span>DIVINE</span> DENTAL</b><small>By Dr. Nand Lal Jha | Sant Nagar, East of Kailash</small></div>
 </div>
 <nav>
@@ -65,28 +78,57 @@ footer a{color:#ffd700;text-decoration:none}
 <button onclick="show('price')">Price List</button>
 <button onclick="show('gallery')">Gallery & Reviews</button>
 <button onclick="show('career')">Career & Visit</button>
+<button onclick="show('contact')">Contact Us</button>
 <button onclick="show('privacy')">Privacy & Policies</button>
 </nav>
 </header>
 
-<!-- PAGE 1 HOME - WELCOME + POSTER + LUXURY -->
+<!-- POPUP - BOOK NOW -->
+<div id="bookModal" class="modal" onclick="if(event.target==this) closeBook()">
+<div class="modal-box">
+<span class="close" onclick="closeBook()">×</span>
+<div style="text-align:center"><img src="logo.jpg" style="width:60px;height:60px;border-radius:50%;object-fit:cover;border:2px solid #d4a017"><h3>Book Appointment - The Divine Dental</h3><p class="small">Fill details, we will confirm on WhatsApp</p></div>
+<input id="bName" placeholder="Your Full Name *">
+<input id="bPhone" placeholder="Your Phone Number *">
+<select id="bTreat">
+<option>General Consultation - Rs. 200</option>
+<option>Teeth Cleaning & Scaling - Rs. 1,499</option>
+<option>Painless Root Canal - Rs. 3,500</option>
+<option>Dental Implant - Rs. 40,000 onwards</option>
+<option>Braces Metal - Rs. 50,000</option>
+<option>Braces Ceramic - Rs. 70,000 onwards</option>
+<option>Clear Aligners - Rs. 1,25,000 onwards</option>
+<option>Teeth Whitening - Rs. 5,999</option>
+<option>Wisdom Tooth Extraction - Rs. 5,000 onwards</option>
+<option>Crown & Bridge</option>
+<option>Kids Dentistry</option>
+<option>Smile Designing</option>
+<option>Other Treatment</option>
+</select>
+<input id="bDate" type="date">
+<textarea id="bMsg" placeholder="Your Problem / Message (Optional)"></textarea>
+<button class="btn btn2" style="width:100%" onclick="confirmBook()">Confirm On WhatsApp →</button>
+<p class="small" style="text-align:center;margin-top:8px">Or Call Directly: 93111 31744 | 91556 27744</p>
+</div>
+</div>
+
+<!-- PAGE 1 HOME -->
 <div id="home" class="page active">
 <div class="hero">
 <div class="welcome">WELCOME</div>
-<div class="welcome-sub">WELCOME TO THE DIVINE DENTAL</div>
+<div class="divine-title">THE DIVINE DENTAL</div>
 <div class="luxury">Where Luxury Meets Excellence</div>
-<p>आपका भरोसा, हमारा दायित्व | YOUR TRUST | OUR RESPONSIBILITY</p>
+<div class="hindi-line">आपका भरोसा, हमारा दायित्व</div>
+<div class="english-line">YOUR TRUST | OUR RESPONSIBILITY</div>
 <h1>Tooth Pain or a Perfect Smile,<br><span>One Trusted Destination.</span></h1>
 <p>Painless | Honest | Affordable Dentistry in Sant Nagar, East of Kailash, New Delhi.<br>We explain first, then treat - without pain and without fear.</p>
-<a class="btn" href="https://wa.me/919311131744?text=Hello%20Doctor,%20I%20want%20to%20book%20an%20appointment%20at%20The%20Divine%20Dental">Book Appointment</a>
-<a class="btn btn2" href="https://wa.me/919311131744">WhatsApp 93111 31744</a>
-<!-- CLINIC POSTER - HOME PAGE -->
-<img src="images/clinic-poster.jpg" alt="The Divine Dental - Clinic Poster" onerror="this.src='images/clinic-entrance.jpg'">
+<button class="btn" onclick="openBook('General Appointment')">Book Appointment</button>
+<button class="btn btn2" onclick="openBook('WhatsApp Booking')">WhatsApp 93111 31744</button>
+<img src="poster.jpg" alt="The Divine Dental - Clinic Poster">
 <p style="margin-top:12px">424 Ground Floor, Sant Nagar, East of Kailash - 110065 | 10 AM - 06 PM | 93111 31744</p>
 </div>
 
 <h2>Why Choose The Divine Dental?</h2>
-<p>Not luxury for show, but care you can trust.</p>
 <div class="grid">
 <div class="card"><div class="why-row"><div class="why-num">1</div><div><h3>High-Class Sterilization</h3><p>100% sterilized instruments for every patient. Clean, safe and hygienic clinic.</p></div></div></div>
 <div class="card"><div class="why-row"><div class="why-num">2</div><div><h3>Professional & Young Dentist</h3><p>Dr. Nand Lal Jha is a young, modern and highly knowledgeable dentist.</p></div></div></div>
@@ -99,98 +141,112 @@ footer a{color:#ffd700;text-decoration:none}
 <div class="card"><div class="why-row"><div class="why-num">9</div><div><h3>Honest Advice, Always</h3><p>If treatment is not needed, we will tell you honestly.</p></div></div></div>
 <div class="card"><div class="why-row"><div class="why-num">10</div><div><h3>One Doctor, Complete Responsibility</h3><p>Dr. Nand Lal Jha meets you on every visit. Your trust is our responsibility.</p></div></div></div>
 </div>
+<div class="card"><img src="doctor.jpg" alt="Dr. Nand Lal Jha"><h3>Meet Dr. Nand Lal Jha - BDS, MPMSU | Regd. No: 11453/A</h3><p>Founder and Chief Dental Surgeon.</p><button class="btn" onclick="openBook('Consult Dr. Jha')">Consult Dr. Jha</button></div>
+<div class="card"><img src="clinic1.jpg" alt="Clinic Entrance"><h3>Our Clinic - Sant Nagar, East of Kailash</h3><p>Clean, modern and comfortable clinic.</p></div>
 </div>
 
-<!-- PAGE 2 ABOUT - UPDATED 12 LINES -->
+<!-- PAGE 2 ABOUT - BOX + POINTERS - OLD + NEW COMBINED -->
 <div id="about" class="page">
 <h2>About Dr. Nand Lal Jha</h2>
-<div class="card"><img src="images/dr-jha.jpg" alt="Dr. Nand Lal Jha" style="height:340px" onerror="this.src='https://via.placeholder.com/800x340?text=Dr.+Nand+Lal+Jha'">
+<div class="card"><img src="doctor.jpg" alt="Dr. Nand Lal Jha" style="height:360px">
 <h3>The doctor you will meet on every visit.</h3>
 <p><b>Dr. Nand Lal Jha - BDS, MPMSU | Regd. No: 11453/A</b><br>Founder and Chief Dental Surgeon at The Divine Dental, 424 Ground Floor, Sant Nagar, East of Kailash - 110065.</p>
-<p>Dr. Nand Lal Jha has an excellent academic background. He has completed his BDS in 2024 from Rishiraj Dental College, which is recognized by Madhya Pradesh Medical Science University (MPMSU), Jabalpur.</p>
-<p>His philosophy is simple - <b>first remove the fear, then remove the pain.</b></p>
-<p>Dr. Nand has specialized in Painless Root Canal Treatment, Clear Aligners, Braces, Tooth Extraction, Wisdom Tooth Removal, Smile Designing, Crown and Bridge, and many more advanced dental treatments.</p>
-<p>He believes in modern dentistry with a human touch - latest techniques, gentle handling, and honest guidance for every patient.</p>
-<p>His approach is patient-centric. Every patient gets a clear plan, honest cost, and complete explanation before treatment begins. No pressure, no confusion - only what is right for you.</p>
-<p><b>Education:</b> BDS - 2024, Rishiraj Dental College, Recognized by MPMSU, Jabalpur<br><b>Registration:</b> Regd. No: 11453/A<br><b>Expertise:</b> Painless Root Canal, Dental Implants, Braces & Aligners, Smile Designing, Crown & Bridge, Wisdom Tooth Removal, Kids Dentistry<br><b>Clinic:</b> Modern setup, high-class sterilization, comfortable and hygienic environment.</p>
-<a class="btn" href="https://wa.me/919311131744?text=I%20want%20to%20consult%20Dr.%20Jha">Consult Dr. Jha</a></div>
 </div>
 
-<!-- PAGE 3 TREATMENTS WITH PRICE + IMPLANT TYPES - CLICK = WHATSAPP -->
+<div class="point-box"><div class="point-icon">🎓</div><div><h3>Excellent Academic Background</h3><p>Dr. Nand Lal Jha has an excellent academic background. He has completed his BDS in 2024 from Rishiraj Dental College, which is recognized by Madhya Pradesh Medical Science University (MPMSU), Jabalpur.</p></div></div>
+
+<div class="point-box"><div class="point-icon">💡</div><div><h3>His Philosophy</h3><p>First remove the fear, then remove the pain. Every patient is treated with patience, care and complete honesty.</p></div></div>
+
+<div class="point-box"><div class="point-icon">🦷</div><div><h3>Specialized Treatments</h3><p>Painless Root Canal, Clear Aligners, Braces, Tooth Extraction, Wisdom Tooth Removal, Smile Designing, Crown & Bridge, Dental Implants and many more advanced treatments.</p></div></div>
+
+<div class="point-box"><div class="point-icon">✨</div><div><h3>Modern Dentistry With Human Touch</h3><p>Latest techniques + gentle handling + honest guidance. Modern setup, high-class sterilization, comfortable and hygienic environment.</p></div></div>
+
+<div class="point-box"><div class="point-icon">👨‍⚕️</div><div><h3>One Doctor, Complete Attention</h3><p>Dr. Jha meets you on every visit - from first check-up to final follow-up. Every patient gets a clear plan and honest cost before treatment.</p></div></div>
+
+<div class="point-box"><div class="point-icon">🤝</div><div><h3>Patient-Centric Approach</h3><p>No pressure, no confusion. Treatment is planned around your teeth, your budget and your time. We first explain, then we treat.</p></div></div>
+
+<div class="point-box"><div class="point-icon">📋</div><div><h3>Education & Registration</h3><p><b>Education:</b> BDS - 2024, Rishiraj Dental College, Recognized by MPMSU, Jabalpur<br><b>Registration:</b> Regd. No: 11453/A<br><b>Expertise:</b> Painless RCT, Implants, Braces & Aligners, Smile Designing, Crown & Bridge, Wisdom Tooth, Kids Dentistry</p></div></div>
+
+<div class="card"><img src="clinic5.jpg" alt="Dr. Jha At Work"><h3>Dr. Jha At Work</h3><p>One doctor, complete attention on every visit.</p><button class="btn" onclick="openBook('Consult Dr. Jha')">Consult Dr. Jha</button></div>
+</div>
+
+<!-- PAGE 3 TREATMENTS -->
 <div id="treatments" class="page">
-<h2>Our Treatments - With Price - Click Any Treatment To Book On WhatsApp</h2>
-<p>Click on any treatment card, it will open WhatsApp with Treatment Name and Price.</p>
+<h2>Our Treatments - With Price - Click Any Treatment To Book</h2>
+<p>Click on any treatment card, a Pop Up will open. Fill details and confirm on WhatsApp.</p>
 <div class="grid" id="treatGrid"></div>
 
 <h2>Dental Implants - Complete Implant Solutions</h2>
-<div class="card"><img src="images/clinic-interior.jpg" alt="Dental Implants" onerror="this.src='https://via.placeholder.com/800x200?text=Dental+Implants'">
-<h3>Permanent Solution For Missing Teeth - Natural Look, Natural Feel</h3>
-<p>Get back your natural smile with dental implants. Strong, permanent and comfortable - eat anything with confidence.</p>
+<div class="card"><img src="clinic4.jpg" alt="Dental Implants">
+<h3>Permanent Solution For Missing Teeth</h3>
 <div class="implant-box">
-<p><b>1. Single Tooth Implant</b> - For one missing tooth. Looks and works like your natural tooth.</p>
-<p><b>2. Keyhole Implant</b> - Minimally invasive, small incision, faster healing, less pain.</p>
-<p><b>3. All-on-4 Implant</b> - Full arch fixed on only 4 implants. Best for full mouth missing teeth.</p>
-<p><b>4. All-on-6 Implant</b> - Full arch with extra support of 6 implants for more strength.</p>
-<p><b>5. All-on-8 Implant</b> - Maximum support, maximum stability for full mouth rehabilitation.</p>
+<p><b>1. Single Tooth Implant</b> - For one missing tooth.</p>
+<p><b>2. Keyhole Implant</b> - Minimally invasive, faster healing, less pain.</p>
+<p><b>3. All-on-4 Implant</b> - Full arch fixed on only 4 implants.</p>
+<p><b>4. All-on-6 Implant</b> - Full arch with extra support of 6 implants.</p>
+<p><b>5. All-on-8 Implant</b> - Maximum support for full mouth rehabilitation.</p>
 <p><b>6. Full Mouth Implant</b> - Complete upper and lower fixed teeth solution.</p>
 </div>
-<p><b>Price Note:</b> Price List is same as given by clinic. Dental Implant starts at Rs. 40,000 onwards. Final plan for Keyhole / All-on-4 / All-on-6 / All-on-8 will be explained after check-up and X-Ray, with same transparent pricing policy. No extra hidden charges.</p>
+<p><b>Price Note:</b> Price List is same as given by clinic. Dental Implant starts at Rs. 40,000 onwards.</p>
 <div class="price-tag">Dental Implant - Rs. 40,000 onwards</div><br>
-<a class="btn" href="https://wa.me/919311131744?text=Hello%20Doctor,%20I%20want%20to%20book%20for%20Dental%20Implant%20-%20Rs.%2040000%20onwards%20-%20Single%20/%20Keyhole%20/%20All-on-4%20/%20All-on-8">Book For Implant On WhatsApp</a></div>
+<button class="btn" onclick="openBook('Dental Implant - Rs. 40000 onwards')">Book For Implant</button></div>
 
 <h2>Do You Want Clear Aligners?</h2>
-<div class="card"><h3>Straighten Your Teeth Without Wires - US Based & Indian Brand Clear Aligners.</h3>
+<div class="card"><img src="clinic8.jpg" alt="Clear Aligners"><h3>Straighten Your Teeth Without Wires - US Based & Indian Brand Clear Aligners.</h3>
 <p>1. <b>Transparent</b> - Almost invisible<br>2. <b>Removable</b> - Eat, brush and clean easily<br>3. <b>Comfortable</b> - No wires, no cuts</p>
-<p><b>Honest Advice, Always:</b> US Brand or Indian Brand - best option will be advised after consultation, based on teeth, budget and treatment time.</p>
 <div class="price-tag">Clear Aligners - Rs. 1,25,000 onwards</div><br>
-<a class="btn" href="https://wa.me/919311131744?text=I%20want%20Free%20Aligner%20Consultation">Get My Free Aligner Consultation</a></div>
+<button class="btn" onclick="openBook('Clear Aligners - Rs. 125000 onwards')">Get My Free Aligner Consultation</button></div>
 </div>
 
-<!-- PAGE 4 PRICE - SAME AS GIVEN, NO CHANGE -->
+<!-- PAGE 4 PRICE -->
 <div id="price" class="page">
 <h2>Treatment Price List</h2>
-<p>Transparent pricing. Final cost depends on your case - confirmed after check-up. No hidden charges. <b>Price List is exactly as given by clinic - no change made.</b></p>
+<p>Transparent pricing. Final cost confirmed after check-up. <b>Price List is exactly as given by clinic - no change made.</b></p>
 <div class="card" style="padding:0;overflow:auto">
 <table><tr><th>Treatment</th><th>Price</th><th></th></tr>
-<tr><td>General Consultation & Check-up</td><td>Rs. 200</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20General%20Consultation%20Rs.%20200">Book</a></td></tr>
-<tr><td>Teeth Cleaning & Scaling / Polishing</td><td>Rs. 1,499</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Teeth%20Cleaning%20Rs.%201499">Book</a></td></tr>
-<tr><td>Tooth Coloured Filling - Normal</td><td>Rs. 1,500</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Filling%20Normal%20Rs.%201500">Book</a></td></tr>
-<tr><td>Tooth Coloured Filling - Light Cure</td><td>Rs. 3,000</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Filling%20Light%20Cure%20Rs.%203000">Book</a></td></tr>
-<tr><td>Painless Root Canal - Single Visit (Per Tooth)</td><td>Rs. 3,500</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Root%20Canal%20Rs.%203500">Book</a></td></tr>
-<tr><td>Crown - PFM</td><td>Rs. 2,500 onwards</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Crown%20PFM%20Rs.%202500">Book</a></td></tr>
-<tr><td>Crown - Zirconia</td><td>Rs. 7,000 onwards</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Crown%20Zirconia%20Rs.%207000">Book</a></td></tr>
-<tr><td>Crown - E-Max</td><td>Rs. 12,000 onwards</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Crown%20E-Max%20Rs.%2012000">Book</a></td></tr>
-<tr><td>Crown - 3M Lava</td><td>Rs. 12,000 onwards</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Crown%203M%20Lava%20Rs.%2012000">Book</a></td></tr>
-<tr><td>Teeth Whitening - Single Visit</td><td>Rs. 5,999</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Teeth%20Whitening%20Rs.%205999">Book</a></td></tr>
-<tr><td>Tooth Extraction - Painless</td><td>Rs. 1,000</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Tooth%20Extraction%20Rs.%201000">Book</a></td></tr>
-<tr><td>Wisdom Tooth Extraction</td><td>Rs. 5,000 onwards</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Wisdom%20Tooth%20Rs.%205000">Book</a></td></tr>
-<tr><td>Gum Treatment / Deep Cleaning</td><td>Rs. 2,500</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Gum%20Treatment%20Rs.%202500">Book</a></td></tr>
-<tr><td>Denture - Upper / Lower Arch</td><td>Rs. 25,000 each</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Denture%20Rs.%2025000">Book</a></td></tr>
-<tr><td>Complete Denture (Upper + Lower)</td><td>Rs. 40,000</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Complete%20Denture%20Rs.%2040000">Book</a></td></tr>
-<tr><td>Dental Implant</td><td>Rs. 40,000 onwards</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Dental%20Implant%20Rs.%2040000">Book</a></td></tr>
-<tr><td><b>Braces - Metal (Full Treatment)</b></td><td><b>Rs. 50,000</b></td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Braces%20Metal%20Rs.%2050000">Book</a></td></tr>
-<tr><td>Braces - Ceramic</td><td>Rs. 70,000 onwards</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Braces%20Ceramic%20Rs.%2070000">Book</a></td></tr>
-<tr><td>Braces - Self Ligating</td><td>Rs. 90,000 onwards</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Braces%20Self%20Ligating%20Rs.%2090000">Book</a></td></tr>
-<tr><td>Clear Aligners</td><td>Rs. 1,25,000 onwards</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Clear%20Aligners%20Rs.%20125000">Book</a></td></tr>
-<tr><td>Kids Dentistry - Fluoride / Sealant</td><td>Rs. 1,500 onwards</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Kids%20Dentistry%20Rs.%201500">Book</a></td></tr>
-<tr><td>Veneers (Per Tooth)</td><td>Rs. 12,000 onwards</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Veneers%20Rs.%2012000">Book</a></td></tr>
-<tr><td>Composite Lamination (Per Tooth)</td><td>Rs. 3,000 onwards</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Composite%20Lamination%20Rs.%203000">Book</a></td></tr>
-<tr><td>Smile Designing - Consultation</td><td>Free with Treatment</td><td><a href="https://wa.me/919311131744?text=I%20want%20to%20book%20Smile%20Designing">Book</a></td></tr>
+<tr><td>General Consultation & Check-up</td><td>Rs. 200</td><td><button class="btn" onclick="openBook('General Consultation - Rs. 200')">Book</button></td></tr>
+<tr><td>Teeth Cleaning & Scaling / Polishing</td><td>Rs. 1,499</td><td><button class="btn" onclick="openBook('Teeth Cleaning - Rs. 1499')">Book</button></td></tr>
+<tr><td>Tooth Coloured Filling - Normal</td><td>Rs. 1,500</td><td><button class="btn" onclick="openBook('Filling Normal - Rs. 1500')">Book</button></td></tr>
+<tr><td>Tooth Coloured Filling - Light Cure</td><td>Rs. 3,000</td><td><button class="btn" onclick="openBook('Filling Light Cure - Rs. 3000')">Book</button></td></tr>
+<tr><td>Painless Root Canal - Single Visit (Per Tooth)</td><td>Rs. 3,500</td><td><button class="btn" onclick="openBook('Root Canal - Rs. 3500')">Book</button></td></tr>
+<tr><td>Crown - PFM</td><td>Rs. 2,500 onwards</td><td><button class="btn" onclick="openBook('Crown PFM - Rs. 2500')">Book</button></td></tr>
+<tr><td>Crown - Zirconia</td><td>Rs. 7,000 onwards</td><td><button class="btn" onclick="openBook('Crown Zirconia - Rs. 7000')">Book</button></td></tr>
+<tr><td>Crown - E-Max</td><td>Rs. 12,000 onwards</td><td><button class="btn" onclick="openBook('Crown E-Max - Rs. 12000')">Book</button></td></tr>
+<tr><td>Crown - 3M Lava</td><td>Rs. 12,000 onwards</td><td><button class="btn" onclick="openBook('Crown 3M Lava - Rs. 12000')">Book</button></td></tr>
+<tr><td>Teeth Whitening - Single Visit</td><td>Rs. 5,999</td><td><button class="btn" onclick="openBook('Teeth Whitening - Rs. 5999')">Book</button></td></tr>
+<tr><td>Tooth Extraction - Painless</td><td>Rs. 1,000</td><td><button class="btn" onclick="openBook('Tooth Extraction - Rs. 1000')">Book</button></td></tr>
+<tr><td>Wisdom Tooth Extraction</td><td>Rs. 5,000 onwards</td><td><button class="btn" onclick="openBook('Wisdom Tooth - Rs. 5000')">Book</button></td></tr>
+<tr><td>Gum Treatment / Deep Cleaning</td><td>Rs. 2,500</td><td><button class="btn" onclick="openBook('Gum Treatment - Rs. 2500')">Book</button></td></tr>
+<tr><td>Denture - Upper / Lower Arch</td><td>Rs. 25,000 each</td><td><button class="btn" onclick="openBook('Denture - Rs. 25000')">Book</button></td></tr>
+<tr><td>Complete Denture (Upper + Lower)</td><td>Rs. 40,000</td><td><button class="btn" onclick="openBook('Complete Denture - Rs. 40000')">Book</button></td></tr>
+<tr><td>Dental Implant</td><td>Rs. 40,000 onwards</td><td><button class="btn" onclick="openBook('Dental Implant - Rs. 40000')">Book</button></td></tr>
+<tr><td><b>Braces - Metal (Full Treatment)</b></td><td><b>Rs. 50,000</b></td><td><button class="btn" onclick="openBook('Braces Metal - Rs. 50000')">Book</button></td></tr>
+<tr><td>Braces - Ceramic</td><td>Rs. 70,000 onwards</td><td><button class="btn" onclick="openBook('Braces Ceramic - Rs. 70000')">Book</button></td></tr>
+<tr><td>Braces - Self Ligating</td><td>Rs. 90,000 onwards</td><td><button class="btn" onclick="openBook('Braces Self Ligating - Rs. 90000')">Book</button></td></tr>
+<tr><td>Clear Aligners</td><td>Rs. 1,25,000 onwards</td><td><button class="btn" onclick="openBook('Clear Aligners - Rs. 125000')">Book</button></td></tr>
+<tr><td>Kids Dentistry - Fluoride / Sealant</td><td>Rs. 1,500 onwards</td><td><button class="btn" onclick="openBook('Kids Dentistry - Rs. 1500')">Book</button></td></tr>
+<tr><td>Veneers (Per Tooth)</td><td>Rs. 12,000 onwards</td><td><button class="btn" onclick="openBook('Veneers - Rs. 12000')">Book</button></td></tr>
+<tr><td>Composite Lamination (Per Tooth)</td><td>Rs. 3,000 onwards</td><td><button class="btn" onclick="openBook('Composite Lamination - Rs. 3000')">Book</button></td></tr>
+<tr><td>Smile Designing - Consultation</td><td>Free with Treatment</td><td><button class="btn" onclick="openBook('Smile Designing')">Book</button></td></tr>
 </table></div>
-<p class="small">* Prices as per Dr. Nand Lal Jha. Your exact plan and cost will be explained before treatment begins.</p>
-<a class="btn btn2" href="https://wa.me/919311131744?text=Please%20send%20me%20my%20best%20quotation">Get My Best Quotation on WhatsApp</a>
+<p class="small">* Prices as per Dr. Nand Lal Jha.</p>
+<button class="btn btn2" onclick="openBook('Best Quotation')">Get My Best Quotation on WhatsApp</button>
 </div>
 
 <!-- PAGE 5 GALLERY -->
 <div id="gallery" class="page">
 <h2>Our Clinic Gallery - All Clinic Images</h2>
 <div class="grid">
-<div class="card"><img src="images/clinic-entrance.jpg" alt="Clinic Entrance" onerror="this.src='https://via.placeholder.com/600x300?text=Clinic+Entrance'"><h3>Clinic Entrance - Outside View</h3></div>
-<div class="card"><img src="images/clinic-evening.jpg" alt="Evening View" onerror="this.src='https://via.placeholder.com/600x300?text=Evening+View'"><h3>Clinic Entrance - Evening View</h3></div>
-<div class="card"><img src="images/reception.jpg" alt="Reception" onerror="this.src='https://via.placeholder.com/600x300?text=Reception'"><h3>Reception Area</h3></div>
-<div class="card"><img src="images/clinic-interior.jpg" alt="Interior" onerror="this.src='https://via.placeholder.com/600x300?text=Clinic+Interior'"><h3>Clinic Interior</h3></div>
-<div class="card"><img src="images/dr-at-work.jpg" alt="Dr At Work" onerror="this.src='https://via.placeholder.com/600x300?text=Dr+At+Work'"><h3>Dr. Jha At Work</h3></div>
-<div class="card"><img src="images/sterilization.jpg" alt="Sterilization" onerror="this.src='https://via.placeholder.com/600x300?text=Sterilization'"><h3>Sterilization Equipment</h3></div>
+<div class="card"><img src="clinic1.jpg" alt="Clinic 1"><h3>Clinic 1 - Entrance - Outside View</h3></div>
+<div class="card"><img src="clinic2.jpg" alt="Clinic 2"><h3>Clinic 2 - Entrance - Evening View</h3></div>
+<div class="card"><img src="clinic3.jpg" alt="Clinic 3"><h3>Clinic 3 - Reception Area</h3></div>
+<div class="card"><img src="clinic4.jpg" alt="Clinic 4"><h3>Clinic 4 - Clinic Interior</h3></div>
+<div class="card"><img src="clinic5.jpg" alt="Clinic 5"><h3>Clinic 5 - Dr. Jha At Work</h3></div>
+<div class="card"><img src="clinic6.jpg" alt="Clinic 6"><h3>Clinic 6 - Sterilization Equipment</h3></div>
+<div class="card"><img src="clinic7.jpg" alt="Clinic 7"><h3>Clinic 7 - Treatment Setup</h3></div>
+<div class="card"><img src="clinic8.jpg" alt="Clinic 8"><h3>Clinic 8 - Clinic Interior View</h3></div>
+<div class="card"><img src="clinic9.jpg" alt="Clinic 9"><h3>Clinic 9 - How To Reach</h3></div>
+<div class="card"><img src="poster.jpg" alt="Clinic Poster"><h3>Poster - The Divine Dental</h3></div>
 </div>
 <h2>What Patients Say</h2>
 <div class="card review"><p>"I was very scared of root canal treatment. The doctor performed it so gently that I did not even realise when it was completed."</p><b>- Ramesh, Sant Nagar</b></div>
@@ -199,11 +255,11 @@ footer a{color:#ffd700;text-decoration:none}
 <h2>Frequently Asked Questions</h2>
 <div class="faq">
 <details><summary><b>1. Who is the best dentist near me in Sant Nagar?</b></summary><p>The Divine Dental - Dr. Nand Lal Jha (BDS-MPMSU) is near you. 424 Ground Floor, Sant Nagar, East of Kailash - 110065. Call - 93111 31744.</p></details>
-<details><summary><b>2. Does root canal treatment hurt?</b></summary><p>No. With modern anaesthesia and gentle technique, Painless Single-Visit RCT is done with minimal discomfort.</p></details>
-<details><summary><b>3. What is the cost of a dental implant in Delhi?</b></summary><p>Starts at Rs. 40,000 onwards. Final cost explained before treatment.</p></details>
+<details><summary><b>2. Does root canal treatment hurt?</b></summary><p>No. Painless Single-Visit RCT with minimal discomfort.</p></details>
+<details><summary><b>3. What is the cost of a dental implant in Delhi?</b></summary><p>Starts at Rs. 40,000 onwards.</p></details>
 <details><summary><b>4. What is the difference between braces and clear aligners?</b></summary><p>Braces use wires, Aligners are transparent, removable and almost invisible.</p></details>
-<details><summary><b>5. Is teeth whitening safe?</b></summary><p>Yes, when done professionally. Results visible in 1 visit and safe for enamel.</p></details>
-<details><summary><b>6. Can I get an appointment today?</b></summary><p>Yes, in most cases same-day appointment is available. WhatsApp 93111 31744.</p></details>
+<details><summary><b>5. Is teeth whitening safe?</b></summary><p>Yes, when done professionally. Results visible in 1 visit.</p></details>
+<details><summary><b>6. Can I get an appointment today?</b></summary><p>Yes, same-day appointment available. WhatsApp 93111 31744.</p></details>
 <details><summary><b>7. When should my child first visit a dentist?</b></summary><p>By age 3, or when first milk teeth come.</p></details>
 <details><summary><b>8. Do teeth become loose after cleaning / scaling?</b></summary><p>No. Scaling removes tartar. Teeth become stronger.</p></details>
 <details><summary><b>9. What should I do if I have wisdom tooth pain?</b></summary><p>Do not ignore swelling. Visit for X-Ray.</p></details>
@@ -214,83 +270,123 @@ footer a{color:#ffd700;text-decoration:none}
 <!-- PAGE 6 CAREER -->
 <div id="career" class="page">
 <h2>Career - Join Our Team</h2>
-<div class="card"><h3>Dental Assistant</h3><p>Full-time | Sant Nagar, East of Kailash | Freshers can apply. Training will be provided by Dr. Jha.<br><b>Salary: As Per Experience</b></p><a class="btn btn2" href="https://wa.me/919311131744?text=I%20want%20to%20apply%20for%20Dental%20Assistant">Apply on WhatsApp</a></div>
-<div class="card"><h3>Receptionist / Front Desk</h3><p>Full-time | Good communication in English required.<br><b>Salary: As Per Experience</b></p><a class="btn btn2" href="https://wa.me/919311131744?text=I%20want%20to%20apply%20for%20Receptionist">Apply on WhatsApp</a></div>
-<div class="card"><h3>Dental Intern / Observer</h3><p>For BDS students / fresh graduates.<br><b>Stipend: As Per Experience</b></p><a class="btn btn2" href="https://wa.me/919311131744?text=I%20want%20to%20apply%20for%20Intern">Apply on WhatsApp</a></div>
-<div class="card"><h3>Consultant Dentist</h3><p>Visiting / Part-time / Full-time | BDS / MDS | Implant, Ortho, Endo, Pedo specialists.</p><a class="btn" href="https://wa.me/919311131744?text=I%20want%20to%20apply%20as%20Consultant%20Dentist">Apply as Consultant</a></div>
+<div class="card"><h3>Dental Assistant</h3><p>Full-time | Sant Nagar, East of Kailash | Freshers can apply. Training will be provided by Dr. Jha.<br><b>Salary: As Per Experience</b></p><button class="btn btn2" onclick="openBook('Apply Dental Assistant')">Apply on WhatsApp</button></div>
+<div class="card"><h3>Receptionist / Front Desk</h3><p>Full-time | Good communication in English required.<br><b>Salary: As Per Experience</b></p><button class="btn btn2" onclick="openBook('Apply Receptionist')">Apply on WhatsApp</button></div>
+<div class="card"><h3>Dental Intern / Observer</h3><p>For BDS students / fresh graduates.<br><b>Stipend: As Per Experience</b></p><button class="btn btn2" onclick="openBook('Apply Intern')">Apply on WhatsApp</button></div>
+<div class="card"><h3>Consultant Dentist</h3><p>Visiting / Part-time / Full-time | BDS / MDS | Implant, Ortho, Endo, Pedo specialists.</p><button class="btn" onclick="openBook('Apply Consultant Dentist')">Apply as Consultant</button></div>
 <h2>Visit Us</h2>
-<div class="card"><img src="images/clinic-entrance.jpg" alt="Visit Us" onerror="this.src='https://via.placeholder.com/800x250?text=Visit+Us'"><h3>424 Ground Floor, Sant Nagar, East of Kailash - 110065</h3><p>10 AM - 06 PM | 93111 31744 | 91556 27744</p>
+<div class="card"><img src="clinic1.jpg" alt="Visit Us - Clinic 1"><h3>424 Ground Floor, Sant Nagar, East of Kailash - 110065</h3><p>10 AM - 06 PM | 93111 31744 | 91556 27744</p>
 <a class="btn" href="https://www.google.com/maps/search/?api=1&query=The+Divine+Dental+Sant+Nagar+East+of+Kailash">Open in Google Maps</a>
-<a class="btn btn2" href="https://wa.me/919311131744">Book Now</a></div>
+<button class="btn btn2" onclick="openBook('Visit Booking')">Book Now</button></div>
 </div>
 
-<!-- PAGE 7 PRIVACY -->
+<!-- PAGE 7 CONTACT US - NEW -->
+<div id="contact" class="page">
+<h2>Contact Us - The Divine Dental</h2>
+<p>Reach us on any platform - we reply fast. Same transparency everywhere.</p>
+
+<div class="contact-item"><div class="ic" style="background:#25D366">💬</div><div><h3>WhatsApp / Call</h3><p>93111 31744 | 91556 27744<br>10 AM - 06 PM, All Days</p><button class="btn btn2" onclick="openBook('WhatsApp Booking')">Chat On WhatsApp</button></div></div>
+
+<div class="contact-item"><div class="ic" style="background:#E1306C">📸</div><div><h3>Instagram</h3><p>Follow Us: @thedivinedental<br>Daily Smile Tips, Before-After, Reels</p><a class="btn" href="https://instagram.com/thedivinedental" target="_blank">Open Instagram</a></div></div>
+
+<div class="contact-item"><div class="ic" style="background:#1877F2">f</div><div><h3>Facebook</h3><p>Follow Us: The Divine Dental<br>Reviews, Updates, Offers</p><a class="btn" href="https://facebook.com/thedivinedental" target="_blank">Open Facebook</a></div></div>
+
+<div class="contact-item"><div class="ic" style="background:#FF0000">▶</div><div><h3>YouTube</h3><p>Watch: The Divine Dental - Dr. Nand Lal Jha<br>Treatment Videos, Patient Stories</p><a class="btn" href="https://youtube.com/@thedivinedental" target="_blank">Open YouTube</a></div></div>
+
+<div class="contact-item"><div class="ic" style="background:#4285F4">G</div><div><h3>Google Profile</h3><p>THE DIVINE DENTAL on Google<br>Read Reviews, Get Directions, Call Directly</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=The+Divine+Dental+Sant+Nagar+East+of+Kailash" target="_blank">Open Google Profile</a></div></div>
+
+<div class="contact-item"><div class="ic" style="background:#0a7a7a">✉️</div><div><h3>Email Us</h3><p><b>dentotrader@gmail.com</b><br>For Appointment, Career, Collaboration, Feedback - Mail us anytime, we reply within 24 hours.</p><a class="btn" href="mailto:dentotrader@gmail.com?subject=Appointment%20-%20The%20Divine%20Dental">Send Email</a></div></div>
+
+<div class="card"><img src="clinic9.jpg" alt="Clinic 9 - Visit"><h3>Visit Our Clinic</h3><p>424 Ground Floor, Sant Nagar, East of Kailash - 110065<br>10 AM - 06 PM | 93111 31744 | dentotrader@gmail.com</p>
+<button class="btn" onclick="openBook('Visit Booking')">Book Appointment</button>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=The+Divine+Dental+Sant+Nagar+East+of+Kailash">Open Maps</a></div>
+</div>
+
+<!-- PAGE 8 PRIVACY -->
 <div id="privacy" class="page">
 <h2>Privacy Policy & Terms - The Divine Dental</h2>
-<p class="small">Last Updated: 10 December 2026 | Clinic: The Divine Dental, 424 Ground Floor, Sant Nagar, East of Kailash - 110065 | Contact: 93111 31744</p>
+<p class="small">Last Updated: 10 December 2026 | Clinic: The Divine Dental, 424 Ground Floor, Sant Nagar, East of Kailash - 110065 | Contact: 93111 31744 | Email: dentotrader@gmail.com</p>
 <div class="card"><h3>1. Privacy Policy</h3>
-<p><b>What we collect:</b> When you book via WhatsApp, Call, Form or Google, we may collect Name, Phone Number, Age, and Treatment Concern. We do NOT collect Aadhaar, Bank Details, OTP or Password.</p>
-<p><b>How we use it:</b> Only to (a) Confirm appointment, (b) Remind about appointment, (c) Send treatment plan / quotation, (d) Follow-up after treatment if you agree.</p>
-<p><b>What we never do:</b> We never sell, rent or share your data for marketing. X-Ray / Photos used only for treatment, and for Before-After post only with written permission.</p>
-<p><b>WhatsApp & Calls:</b> You can ask us to delete your details - WhatsApp 93111 31744 with "Delete My Data".</p>
-<p><b>Cookies:</b> Website may use basic cookies / Google Analytics. No medical data tracked via cookies.</p>
-<p><b>Children:</b> For patients below 18 years, details taken only from parent / guardian.</p>
-<p><b>Your Rights:</b> Ask what data we have, correct it, or delete it. Contact: 93111 31744.</p></div>
+<p><b>What we collect:</b> Name, Phone Number, Age, Treatment Concern. We do NOT collect Aadhaar, Bank Details, OTP or Password.</p>
+<p><b>How we use it:</b> Only to (a) Confirm appointment, (b) Remind about appointment, (c) Send treatment plan / quotation, (d) Follow-up after treatment.</p>
+<p><b>What we never do:</b> We never sell, rent or share your data for marketing.</p>
+<p><b>WhatsApp & Calls:</b> You can ask us to delete your details - WhatsApp 93111 31744 with "Delete My Data" or Email dentotrader@gmail.com.</p>
+<p><b>Children:</b> For patients below 18 years, details taken only from parent / guardian.</p></div>
 <div class="card"><h3>2. Terms & Conditions</h3>
-<p><b>1. Consultation:</b> Rs. 200 consultation is for check-up and advice only. Treatment cost separate, explained before starting.</p>
-<p><b>2. Price:</b> Prices are starting prices. Final cost depends on case, X-Ray and material. Final quotation confirmed before treatment.</p>
-<p><b>3. Appointment & Cancellation:</b> Please reach 10 minutes early. If late by more than 15 minutes, slot may be given to next patient. Reschedule by WhatsApp at least 2 hours before.</p>
-<p><b>4. Treatment Results:</b> Every mouth is different. Results may vary. Doctor will explain expected result, risks and after-care. No guarantee of 100% result.</p>
-<p><b>5. Payment:</b> Cash / UPI / Card accepted. EMI / part-payment if discussed, confirmed in writing before treatment.</p>
-<p><b>6. Refund:</b> Consultation fee non-refundable. For advance paid for Implant / Aligners / Braces, refund as per work done plus lab cost.</p>
-<p><b>7. Emergency:</b> For severe pain, swelling or bleeding, call 93111 31744 immediately.</p>
-<p><b>8. Website Content:</b> All photos, prices and information belong to The Divine Dental. Do not copy without permission.</p></div>
-<div class="card"><h3>3. Disclaimer</h3><p>Website is for information only. Not a replacement for in-person check-up. Visit clinic for correct diagnosis. In emergency, visit nearest hospital.</p><p>By booking on website / WhatsApp, you agree to Privacy Policy and Terms above.</p><p>For complaint / query: <b>Dr. Nand Lal Jha - 93111 31744</b></p></div>
+<p><b>1. Consultation:</b> Rs. 200 consultation is for check-up and advice only.</p>
+<p><b>2. Price:</b> Prices are starting prices. Final quotation confirmed before treatment.</p>
+<p><b>3. Appointment:</b> Please reach 10 minutes early. Reschedule by WhatsApp at least 2 hours before.</p>
+<p><b>4. Treatment Results:</b> Every mouth is different. Results may vary. No guarantee of 100% result.</p>
+<p><b>5. Payment:</b> Cash / UPI / Card accepted.</p>
+<p><b>6. Refund:</b> Consultation fee non-refundable. Advance refund as per work done plus lab cost.</p>
+<p><b>7. Emergency:</b> For severe pain, swelling or bleeding, call 93111 31744 immediately.</p></div>
+<div class="card"><h3>3. Disclaimer</h3><p>Website is for information only. Not a replacement for in-person check-up. For complaint / query: Dr. Nand Lal Jha - 93111 31744 | dentotrader@gmail.com</p></div>
 </div>
 
 <footer>
 <div class="foot-grid">
-<img src="images/logo.png" alt="Logo - Left Side Footer" onerror="this.src='https://via.placeholder.com/90x90?text=LOGO'">
-<img src="images/dr-jha.jpg" alt="Dr. Nand Lal Jha" class="dr" onerror="this.src='https://via.placeholder.com/90x110?text=Dr.+Jha'">
+<img src="logo.jpg" alt="Logo - Left Side Footer">
+<img src="doctor.jpg" alt="Dr. Nand Lal Jha" class="dr">
 <div>
 <b>THE DIVINE DENTAL</b><br>
 आपका भरोसा, हमारा दायित्व | Your Trust, Our Responsibility.<br>
 Dr. Nand Lal Jha - BDS, MPMSU | Regd. No: 11453/A<br>
 424 Ground Floor, Sant Nagar, East of Kailash - 110065<br>
+Email: dentotrader@gmail.com | Call: 93111 31744<br>
 THE DIVINE DENTAL on Google | Facebook | Instagram | YouTube | WhatsApp<br>
 © 2026 The Divine Dental. All Rights Reserved. | <a href="#" onclick="show('privacy');return false">Privacy & Policies</a>
 </div>
-<img src="images/clinic-interior.jpg" alt="Clinic" style="width:90px;height:110px;border-radius:12px;object-fit:cover;border:3px solid var(--gold)" onerror="this.src='https://via.placeholder.com/90x110?text=Clinic'">
+<img src="clinic9.jpg" alt="Clinic 9 - Footer Clinic Image" style="width:90px;height:110px;border-radius:12px;object-fit:cover;border:3px solid var(--gold)">
 </div>
 </footer>
 
 <script>
+let currentTreat = "General Appointment";
 function show(id){
  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
  document.getElementById(id).classList.add('active');
  document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
- event.target.classList.add('active');
+ if(event && event.target) event.target.classList.add('active');
  window.scrollTo({top:0,behavior:'smooth'});
 }
+function openBook(treat){
+ currentTreat = treat || "General Appointment";
+ document.getElementById('bTreat').value = treat && document.querySelector('#bTreat option[value="'+treat+'"]') ? treat : document.getElementById('bTreat').options[0].text;
+ // Set treatment dropdown text if matches
+ let sel = document.getElementById('bTreat');
+ for(let o of sel.options){ if(treat && treat.includes(o.text.split(' - ')[0])){ sel.value = o.text; break; } }
+ document.getElementById('bookModal').classList.add('open');
+}
+function closeBook(){ document.getElementById('bookModal').classList.remove('open'); }
+function confirmBook(){
+ let n = document.getElementById('bName').value.trim();
+ let p = document.getElementById('bPhone').value.trim();
+ let t = document.getElementById('bTreat').value;
+ let d = document.getElementById('bDate').value;
+ let m = document.getElementById('bMsg').value.trim();
+ if(!n || !p){ alert('Please enter your Name and Phone Number'); return; }
+ let msg = "Hello Doctor, I want to book an appointment at The Divine Dental.\nName: " + n + "\nPhone: " + p + "\nTreatment: " + t + (currentTreat && currentTreat!==t ? " ("+currentTreat+")" : "") + "\nDate: " + (d||"Flexible") + "\nMessage: " + (m||" - ");
+ window.open('https://wa.me/919311131744?text=' + encodeURIComponent(msg), '_blank');
+ closeBook();
+}
 const treatments=[
-["Teeth Whitening","Removes tea, coffee and tobacco stains. White, bright smile in just 1 visit. Safe for enamel.","Rs. 5,999","images/clinic-interior.jpg"],
-["Root Canal Treatment","Painless single-visit RCT. Saves natural tooth and removes pain permanently.","Rs. 3,500","images/dr-at-work.jpg"],
-["Dental Implant","Permanent solution for missing tooth. Single, Keyhole, All-on-4, All-on-6, All-on-8, Full Mouth.","Rs. 40,000 onwards","images/clinic-interior.jpg"],
-["Braces & Aligners","Straighten crooked teeth. Classic Braces or Transparent Clear Aligners - almost invisible.","Braces Metal Rs. 50,000 | Aligners Rs. 1,25,000 onwards","images/dr-at-work.jpg"],
-["Scaling & Cleaning","Removes tartar, stains and bad breath. Keeps gums healthy. Every 6 months.","Rs. 1,499","images/clinic-interior.jpg"],
-["Tooth Extraction","Painless and safe removal of damaged tooth. Complete after-care guidance.","Rs. 1,000","images/dr-at-work.jpg"],
-["Crown & Bridge","Strong ceramic / zirconia crown for broken tooth. Bridge replaces missing tooth.","Crown Rs. 2,500 onwards","images/clinic-interior.jpg"],
-["Wisdom Tooth Extraction","Impacted wisdom tooth causes swelling and pain. Safe, painless extraction.","Rs. 5,000 onwards","images/dr-at-work.jpg"],
-["Paediatric Dentistry","Fear-free treatment for children. First friendship, then check-up.","Rs. 1,500 onwards","images/clinic-interior.jpg"],
-["Gum Treatment","Treatment for bleeding gums, swelling and pyorrhea. Healthy gums mean strong teeth.","Rs. 2,500","images/dr-at-work.jpg"],
-["Smile Designing","Complete smile makeover - whitening, veneers and shaping - designed for your face.","Consultation Free with Treatment","images/clinic-interior.jpg"],
-["Dentures","Comfortable, natural-looking dentures. Eat, speak and smile with confidence.","Rs. 25,000 onwards","images/dr-at-work.jpg"],
-["Cavity Filling","Tooth-coloured filling for cavities. Stops pain and decay. Quick and painless.","Rs. 1,500 onwards","images/clinic-interior.jpg"],
-["Sensitivity Treatment","Pain on cold, hot or sweet food? Protects enamel and gives instant relief.","Check-up Rs. 200","images/dr-at-work.jpg"]
+["Teeth Whitening","Removes tea, coffee and tobacco stains. White, bright smile in just 1 visit. Safe for enamel.","Rs. 5,999","clinic8.jpg"],
+["Root Canal Treatment","Painless single-visit RCT. Saves natural tooth and removes pain permanently.","Rs. 3,500","clinic5.jpg"],
+["Dental Implant","Permanent solution for missing tooth. Single, Keyhole, All-on-4, All-on-6, All-on-8, Full Mouth.","Rs. 40,000 onwards","clinic4.jpg"],
+["Braces & Aligners","Straighten crooked teeth. Classic Braces or Transparent Clear Aligners - almost invisible.","Braces Metal Rs. 50,000 | Aligners Rs. 1,25,000 onwards","clinic5.jpg"],
+["Scaling & Cleaning","Removes tartar, stains and bad breath. Keeps gums healthy. Every 6 months.","Rs. 1,499","clinic8.jpg"],
+["Tooth Extraction","Painless and safe removal of damaged tooth. Complete after-care guidance.","Rs. 1,000","clinic5.jpg"],
+["Crown & Bridge","Strong ceramic / zirconia crown for broken tooth. Bridge replaces missing tooth.","Crown Rs. 2,500 onwards","clinic4.jpg"],
+["Wisdom Tooth Extraction","Impacted wisdom tooth causes swelling and pain. Safe, painless extraction.","Rs. 5,000 onwards","clinic5.jpg"],
+["Paediatric Dentistry","Fear-free treatment for children. First friendship, then check-up.","Rs. 1,500 onwards","clinic8.jpg"],
+["Gum Treatment","Treatment for bleeding gums, swelling and pyorrhea. Healthy gums mean strong teeth.","Rs. 2,500","clinic5.jpg"],
+["Smile Designing","Complete smile makeover - whitening, veneers and shaping - designed for your face.","Consultation Free with Treatment","clinic4.jpg"],
+["Dentures","Comfortable, natural-looking dentures. Eat, speak and smile with confidence.","Rs. 25,000 onwards","clinic5.jpg"],
+["Cavity Filling","Tooth-coloured filling for cavities. Stops pain and decay. Quick and painless.","Rs. 1,500 onwards","clinic8.jpg"],
+["Sensitivity Treatment","Pain on cold, hot or sweet food? Protects enamel and gives instant relief.","Check-up Rs. 200","clinic5.jpg"]
 ];
 document.getElementById('treatGrid').innerHTML=treatments.map(t=>{
- const msg = encodeURIComponent("Hello Doctor, I want to book for " + t[0] + " - Price: " + t[2] + " at The Divine Dental");
- return `<div class="card" style="cursor:pointer" onclick="window.open('https://wa.me/919311131744?text=${msg}','_blank')"><img src="${t[3]}" onerror="this.src='https://via.placeholder.com/600x180?text=${encodeURIComponent(t[0])}'"><h3>${t[0]}</h3><p>${t[1]}</p><div class="price-tag">${t[2]}</div><br><a class="btn" href="https://wa.me/919311131744?text=${msg}">Book for ${t[0]} on WhatsApp</a></div>`
+ return `<div class="card" style="cursor:pointer" onclick="openBook('${t[0]} - ${t[2]}')"><img src="${t[3]}"><h3>${t[0]}</h3><p>${t[1]}</p><div class="price-tag">${t[2]}</div><br><button class="btn" onclick="event.stopPropagation();openBook('${t[0]} - ${t[2]}')">Book for ${t[0]}</button></div>`
 }).join('');
 </script>
 </body>
