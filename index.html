@@ -87,6 +87,10 @@ footer a{color:#ffd700;text-decoration:none}
 .treat-card h3{margin:0;font-size:18px}
 .treat-card p{font-size:13px;color:#555;margin:0}
 .treat-card .btn{margin:8px 0 0 0;align-self:flex-start}
+.pin-card{background:#fff7e0;border-radius:14px;padding:16px;margin:0;box-shadow:0 4px 14px rgba(0,0,0,.06);border:2px solid var(--gold);border-left:5px solid var(--gold);display:flex;flex-direction:column;gap:8px;justify-content:space-between}
+.pin-card h3{margin:0;font-size:18px}
+.pin-card p{font-size:13px;color:#555;margin:0}
+.pin-badge{display:inline-block;background:var(--gold);color:#000;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:800}
 </style>
 </head>
 <body>
@@ -101,13 +105,16 @@ footer a{color:#ffd700;text-decoration:none}
 <h2>Why Choose The Divine Dental? - Best Dental Clinic Near Me</h2><div class="grid"><div class="card"><div class="why-row"><div class="why-num">1</div><div><h3>High-Class Sterilization</h3><p>100% sterilized instruments for every patient.</p></div></div></div><div class="card"><div class="why-row"><div class="why-num">2</div><div><h3>Professional & Young Dentist</h3><p>Dr. Nand Lal Jha is a young, modern and highly knowledgeable dentist.</p></div></div></div><div class="card"><div class="why-row"><div class="why-num">3</div><div><h3>Highly Knowledgeable</h3><p>Every treatment planned with complete knowledge.</p></div></div></div><div class="card"><div class="why-row"><div class="why-num">4</div><div><h3>100% Transparency</h3><p>Complete cost explained before we start. No hidden charges.</p></div></div></div><div class="card"><div class="why-row"><div class="why-num">5</div><div><h3>Painless Approach</h3><p>First we remove fear, then pain.</p></div></div></div><div class="card"><div class="why-row"><div class="why-num">6</div><div><h3>Patient-Centric Doctor</h3><p>One doctor, complete attention.</p></div></div></div><div class="card"><div class="why-row"><div class="why-num">7</div><div><h3>Transparency Across All Platforms</h3><p>Same price - Website, Google, Instagram, YouTube and WhatsApp.</p></div></div></div><div class="card"><div class="why-row"><div class="why-num">8</div><div><h3>We First Explain, Then We Treat</h3><p>You will know what is wrong and what is best for you.</p></div></div></div><div class="card"><div class="why-row"><div class="why-num">9</div><div><h3>Honest Advice, Always</h3><p>If treatment is not needed, we will tell you honestly.</p></div></div></div><div class="card"><div class="why-row"><div class="why-num">10</div><div><h3>One Doctor, Complete Responsibility</h3><p>Dr. Nand Lal Jha meets you on every visit.</p></div></div></div></div>
 <div class="card"><img src="doctor.jpg" alt="Dentist in East of Kailash - Dr. Nand Lal Jha"><h3>Meet Dr. Nand Lal Jha - BDS, MPMSU | Regd. No: 11453/A</h3><p>Best Dentist in Sant Nagar, Dentist in East of Kailash, Near ISKCON Temple.</p><button class="btn" onclick="openBook('Consult Dr. Jha')">Consult Dr. Jha</button></div><div class="card"><img src="clinic1.jpg" alt="Dental Clinic in Sant Nagar - Clinic Photo 1"><h3>Our Clinic - Sant Nagar, East of Kailash, Near ISKCON Temple</h3></div></div>
 
-<!-- ABOUT - FIXED: Dr. Jha At Work me ab Clinic photo nahi, Doctor photo hai -->
 <div id="about" class="page"><h2>About Dr. Nand Lal Jha - Dentist in East of Kailash</h2><div class="card"><img src="doctor.jpg" alt="Dentist Near Me - Dr. Nand Lal Jha" style="height:360px"><h3>The doctor you will meet on every visit.</h3><p><b>Dr. Nand Lal Jha - BDS, MPMSU | Regd. No: 11453/A</b><br>Founder and Chief Dental Surgeon at The Divine Dental, 424 Ground Floor, Sant Nagar, East of Kailash - 110065, Near ISKCON Temple.</p></div><div class="point-box"><div>🎓</div><div><h3>Excellent Academic Background</h3><p>BDS in 2024 from Rishiraj Dental College, recognized by MPMSU, Jabalpur.</p></div></div><div class="point-box"><div>💡</div><div><h3>His Philosophy</h3><p>First remove the fear, then remove the pain.</p></div></div><div class="point-box"><div>🦷</div><div><h3>Specialized Treatments</h3><p>Painless Root Canal, Clear Aligners, Braces, Implant, Wisdom Tooth, Smile Designing, Crown & Bridge.</p></div></div><div class="point-box"><div>✨</div><div><h3>Modern Dentistry With Human Touch</h3><p>Latest techniques + gentle handling + honest guidance.</p></div></div><div class="point-box"><div>👨‍⚕️</div><div><h3>One Doctor, Complete Attention</h3><p>Dr. Jha meets you on every visit.</p></div></div>
 <div class="card"><img src="doctor.jpg" alt="Dr. Nand Lal Jha - Dr. Jha At Work" style="height:360px;object-fit:cover"><h3>Dr. Jha At Work</h3><p>One doctor, complete attention on every visit.</p><button class="btn" onclick="openBook('Consult Dr. Jha')">Consult Dr. Jha</button></div></div>
 
+<!-- TREATMENTS - PINNED ON TOP - NO PHOTO -->
 <div id="treatments" class="page">
 <h2>Our Treatments - Dental Clinic in Sant Nagar</h2>
 <p>Best Dentist Near Me for all treatments. Click any treatment, Pop Up will open.</p>
+<h2>📌 Pinned Treatments - Most Popular</h2>
+<div class="grid" id="pinGrid"></div>
+<h2>All Treatments</h2>
 <div class="grid" id="treatGrid"></div>
 <h2>Dental Implants - Dental Clinic Near ISKCON Temple</h2>
 <div class="card"><h3>Permanent Solution For Missing Teeth</h3><div class="implant-box"><p><b>1. Single Tooth Implant</b> - For one missing tooth.</p><p><b>2. Immediate Implants</b> - Implant on same day of extraction.</p><p><b>3. Key Hole Implant</b> - Minimally invasive, faster healing, less pain.</p><p><b>4. Implant Bridge</b> - Multiple missing teeth fixed on implants.</p><p><b>5. ALL ON 4 IMPLANTS</b> - Full arch fixed on only 4 implants.</p><p><b>6. ALL ON 8 DENTAL IMPLANTS</b> - Maximum support for full mouth.</p><p><b>7. Full Mouth Dental Implants</b> - Complete upper and lower fixed teeth.</p><p><b>8. Full Mouth Rehabilitation</b> - Complete smile + bite correction.</p></div><button class="btn" onclick="openBook('Dental Implant')">Book For Implant</button></div>
@@ -134,6 +141,24 @@ function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.remo
 function openBook(t){currentTreat=t||"General Appointment";document.getElementById('bookModal').classList.add('open');}
 function closeBook(){document.getElementById('bookModal').classList.remove('open');}
 function confirmBook(){let n=document.getElementById('bName').value.trim();let p=document.getElementById('bPhone').value.trim();let t=document.getElementById('bTreat').value;let d=document.getElementById('bDate').value;let m=document.getElementById('bMsg').value.trim();if(!n||!p){alert('Please enter your Name and Phone Number');return;}let msg="Hello Doctor, I want to book an appointment at The Divine Dental.\nName: "+n+"\nPhone: "+p+"\nTreatment: "+t+" ("+currentTreat+")\nDate: "+(d||"Flexible")+"\nMessage: "+(m||" - ");window.open('https://wa.me/919311131744?text='+encodeURIComponent(msg),'_blank');closeBook();}
+// PINNED TREATMENTS - TOP PE
+const pinned=[
+["Painless Single Sitting RCT","Painless Root Canal in Single Sitting - No pain, 1 visit me complete."],
+["Pain Relief","Instant pain relief for tooth pain, swelling and sensitivity."],
+["Aligner and Braces","Straighten teeth with Clear Aligners or Braces - Metal, Ceramic, Invisible."],
+["Extraction","Painless and safe tooth extraction with complete after-care."],
+["Denture","Comfortable, natural-looking dentures - Eat, speak, smile with confidence."],
+["Crown and Bridge","Strong ceramic / zirconia crown and bridge for broken / missing tooth."],
+["Implant","Permanent solution for missing tooth - Single, Keyhole, All-on-4, All-on-8."],
+["Cosmetics Treatment","Complete cosmetic treatments - Smile Designing, Whitening, Veneers."],
+["Wisdom Tooth Removal","Safe, painless wisdom tooth removal - swelling and pain se relief."],
+["Sensitivity Treatment","Cold, hot, sweet pe pain? Sensitivity ka permanent solution."],
+["Teeth Cleaning and Polishing","Removes tartar, stains, bad breath - Clean, shiny teeth."],
+["Teeth Whitening","Tea, coffee, tobacco stains hataye - White, bright smile in 1 visit."],
+["Pediatric","Fear-free dental care for kids - First friendship, then check-up."]
+];
+document.getElementById('pinGrid').innerHTML=pinned.map(t=>{return `<div class="pin-card"><div><span class="pin-badge">📌 PINNED</span><h3 style="margin-top:6px">${t[0]}</h3><p>${t[1]}</p></div><button class="btn" onclick="openBook('${t[0]}')">Book for ${t[0]}</button></div>`}).join('');
+// ALL TREATMENTS - NO PHOTO - ONLY NAME + BOOK
 const treatments=[
 ["Teeth Whitening","Removes tea, coffee and tobacco stains. White, bright smile in 1 visit."],
 ["Teeth Cleaning and Whitening","Complete cleaning + whitening for a fresh, bright smile."],
