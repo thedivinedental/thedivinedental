@@ -31,7 +31,7 @@ nav button.active,nav button:hover{background:var(--gold);color:#000;border-colo
 .btn{display:inline-block;background:var(--gold);color:#000;padding:13px 22px;border-radius:30px;font-weight:800;text-decoration:none;margin:6px;border:none;cursor:pointer}
 .btn2{background:#25D366;color:#fff}
 .card{background:#fff;border-radius:14px;padding:18px;margin:12px 0;box-shadow:0 4px 16px rgba(0,0,0,.06)}
-.card img{width:100%;height:190px;object-fit:cover;border-radius:10px;margin-bottom:10px}
+.card img{width:100%;height:200px;object-fit:cover;border-radius:10px;margin-bottom:10px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:700px){.grid{grid-template-columns:1fr}.hero h1{font-size:26px}.welcome{font-size:40px;letter-spacing:4px}}
 h2{color:var(--dark);margin:22px 0 10px;font-size:26px;border-left:5px solid var(--gold);padding-left:10px}
@@ -40,10 +40,8 @@ h3{color:var(--teal);margin:8px 0 6px}
 table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
 th,td{padding:11px 10px;border-bottom:1px solid #eee;text-align:left;font-size:14px}
 th{background:var(--dark);color:#fff}
-footer{background:var(--dark);color:#fff;padding:28px 16px;margin-top:20px}
-.foot-grid{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap;justify-content:center;text-align:left;max-width:1000px;margin:0 auto}
-.foot-grid img{width:90px;height:90px;object-fit:cover;border-radius:50%;border:3px solid var(--gold);background:#fff}
-.foot-grid .dr{width:90px;height:110px;border-radius:12px}
+footer{background:var(--dark);color:#fff;padding:28px 16px;margin-top:20px;text-align:center}
+footer img{width:90px;height:90px;object-fit:cover;border-radius:50%;border:3px solid var(--gold);background:#fff;margin-bottom:10px}
 footer a{color:#ffd700;text-decoration:none}
 .faq details{background:#fff;padding:14px;border-radius:12px;margin:8px 0}
 .review{border-left:4px solid var(--gold)}
@@ -52,16 +50,14 @@ footer a{color:#ffd700;text-decoration:none}
 .why-row{display:flex;gap:12px;align-items:flex-start}
 .implant-box{background:#eefaf8;border:1px solid #ccefe9;border-radius:12px;padding:14px;margin:10px 0}
 .point-box{display:flex;gap:12px;background:#f8fffe;border:1px solid #d9f0ec;border-left:5px solid var(--gold);border-radius:12px;padding:14px;margin:10px 0;align-items:flex-start}
-.point-icon{font-size:22px}
-/* POPUP */
 .modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.6);z-index:999;align-items:center;justify-content:center;padding:16px}
 .modal.open{display:flex}
 .modal-box{background:#fff;width:100%;max-width:420px;border-radius:18px;padding:22px;position:relative}
 .modal-box input,.modal-box select,.modal-box textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin:6px 0}
 .close{position:absolute;right:14px;top:10px;font-size:22px;cursor:pointer}
-/* CONTACT */
 .contact-item{display:flex;gap:14px;align-items:center;background:#fff;border-radius:14px;padding:16px;margin:10px 0;box-shadow:0 4px 14px rgba(0,0,0,.05)}
 .contact-item .ic{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;color:#fff}
+.gallery-tag{display:inline-block;background:#eefaf8;color:#0a7a7a;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:700}
 </style>
 </head>
 <body>
@@ -83,7 +79,7 @@ footer a{color:#ffd700;text-decoration:none}
 </nav>
 </header>
 
-<!-- POPUP - BOOK NOW -->
+<!-- POPUP -->
 <div id="bookModal" class="modal" onclick="if(event.target==this) closeBook()">
 <div class="modal-box">
 <span class="close" onclick="closeBook()">×</span>
@@ -108,7 +104,7 @@ footer a{color:#ffd700;text-decoration:none}
 <input id="bDate" type="date">
 <textarea id="bMsg" placeholder="Your Problem / Message (Optional)"></textarea>
 <button class="btn btn2" style="width:100%" onclick="confirmBook()">Confirm On WhatsApp →</button>
-<p class="small" style="text-align:center;margin-top:8px">Or Call Directly: 93111 31744 | 91556 27744</p>
+<p class="small" style="text-align:center;margin-top:8px">Or Call: 93111 31744 | 91556 27744</p>
 </div>
 </div>
 
@@ -127,7 +123,6 @@ footer a{color:#ffd700;text-decoration:none}
 <img src="poster.jpg" alt="The Divine Dental - Clinic Poster">
 <p style="margin-top:12px">424 Ground Floor, Sant Nagar, East of Kailash - 110065 | 10 AM - 06 PM | 93111 31744</p>
 </div>
-
 <h2>Why Choose The Divine Dental?</h2>
 <div class="grid">
 <div class="card"><div class="why-row"><div class="why-num">1</div><div><h3>High-Class Sterilization</h3><p>100% sterilized instruments for every patient. Clean, safe and hygienic clinic.</p></div></div></div>
@@ -139,35 +134,26 @@ footer a{color:#ffd700;text-decoration:none}
 <div class="card"><div class="why-row"><div class="why-num">7</div><div><h3>Transparency Across All Platforms</h3><p>Same price, same honesty - Website, Google, Instagram, YouTube and WhatsApp.</p></div></div></div>
 <div class="card"><div class="why-row"><div class="why-num">8</div><div><h3>We First Explain, Then We Treat</h3><p>You will know what is wrong, why it happened, and what is best for you.</p></div></div></div>
 <div class="card"><div class="why-row"><div class="why-num">9</div><div><h3>Honest Advice, Always</h3><p>If treatment is not needed, we will tell you honestly.</p></div></div></div>
-<div class="card"><div class="why-row"><div class="why-num">10</div><div><h3>One Doctor, Complete Responsibility</h3><p>Dr. Nand Lal Jha meets you on every visit. Your trust is our responsibility.</p></div></div></div>
+<div class="card"><div class="why-row"><div class="why-num">10</div><div><h3>One Doctor, Complete Responsibility</h3><p>Dr. Nand Lal Jha meets you on every visit.</p></div></div></div>
 </div>
 <div class="card"><img src="doctor.jpg" alt="Dr. Nand Lal Jha"><h3>Meet Dr. Nand Lal Jha - BDS, MPMSU | Regd. No: 11453/A</h3><p>Founder and Chief Dental Surgeon.</p><button class="btn" onclick="openBook('Consult Dr. Jha')">Consult Dr. Jha</button></div>
-<div class="card"><img src="clinic1.jpg" alt="Clinic Entrance"><h3>Our Clinic - Sant Nagar, East of Kailash</h3><p>Clean, modern and comfortable clinic.</p></div>
+<div class="card"><img src="clinic1.jpg" alt="Clinic Photo 1"><h3>Our Clinic - Sant Nagar, East of Kailash</h3><p>Clean, modern and comfortable clinic.</p></div>
 </div>
 
-<!-- PAGE 2 ABOUT - BOX + POINTERS - OLD + NEW COMBINED -->
+<!-- PAGE 2 ABOUT -->
 <div id="about" class="page">
 <h2>About Dr. Nand Lal Jha</h2>
 <div class="card"><img src="doctor.jpg" alt="Dr. Nand Lal Jha" style="height:360px">
 <h3>The doctor you will meet on every visit.</h3>
-<p><b>Dr. Nand Lal Jha - BDS, MPMSU | Regd. No: 11453/A</b><br>Founder and Chief Dental Surgeon at The Divine Dental, 424 Ground Floor, Sant Nagar, East of Kailash - 110065.</p>
-</div>
-
-<div class="point-box"><div class="point-icon">🎓</div><div><h3>Excellent Academic Background</h3><p>Dr. Nand Lal Jha has an excellent academic background. He has completed his BDS in 2024 from Rishiraj Dental College, which is recognized by Madhya Pradesh Medical Science University (MPMSU), Jabalpur.</p></div></div>
-
-<div class="point-box"><div class="point-icon">💡</div><div><h3>His Philosophy</h3><p>First remove the fear, then remove the pain. Every patient is treated with patience, care and complete honesty.</p></div></div>
-
-<div class="point-box"><div class="point-icon">🦷</div><div><h3>Specialized Treatments</h3><p>Painless Root Canal, Clear Aligners, Braces, Tooth Extraction, Wisdom Tooth Removal, Smile Designing, Crown & Bridge, Dental Implants and many more advanced treatments.</p></div></div>
-
-<div class="point-box"><div class="point-icon">✨</div><div><h3>Modern Dentistry With Human Touch</h3><p>Latest techniques + gentle handling + honest guidance. Modern setup, high-class sterilization, comfortable and hygienic environment.</p></div></div>
-
-<div class="point-box"><div class="point-icon">👨‍⚕️</div><div><h3>One Doctor, Complete Attention</h3><p>Dr. Jha meets you on every visit - from first check-up to final follow-up. Every patient gets a clear plan and honest cost before treatment.</p></div></div>
-
-<div class="point-box"><div class="point-icon">🤝</div><div><h3>Patient-Centric Approach</h3><p>No pressure, no confusion. Treatment is planned around your teeth, your budget and your time. We first explain, then we treat.</p></div></div>
-
-<div class="point-box"><div class="point-icon">📋</div><div><h3>Education & Registration</h3><p><b>Education:</b> BDS - 2024, Rishiraj Dental College, Recognized by MPMSU, Jabalpur<br><b>Registration:</b> Regd. No: 11453/A<br><b>Expertise:</b> Painless RCT, Implants, Braces & Aligners, Smile Designing, Crown & Bridge, Wisdom Tooth, Kids Dentistry</p></div></div>
-
-<div class="card"><img src="clinic5.jpg" alt="Dr. Jha At Work"><h3>Dr. Jha At Work</h3><p>One doctor, complete attention on every visit.</p><button class="btn" onclick="openBook('Consult Dr. Jha')">Consult Dr. Jha</button></div>
+<p><b>Dr. Nand Lal Jha - BDS, MPMSU | Regd. No: 11453/A</b><br>Founder and Chief Dental Surgeon at The Divine Dental, 424 Ground Floor, Sant Nagar, East of Kailash - 110065.</p></div>
+<div class="point-box"><div>🎓</div><div><h3>Excellent Academic Background</h3><p>Dr. Nand Lal Jha has completed his BDS in 2024 from Rishiraj Dental College, which is recognized by Madhya Pradesh Medical Science University (MPMSU), Jabalpur.</p></div></div>
+<div class="point-box"><div>💡</div><div><h3>His Philosophy</h3><p>First remove the fear, then remove the pain. Every patient is treated with patience, care and complete honesty.</p></div></div>
+<div class="point-box"><div>🦷</div><div><h3>Specialized Treatments</h3><p>Painless Root Canal, Clear Aligners, Braces, Tooth Extraction, Wisdom Tooth Removal, Smile Designing, Crown & Bridge, Dental Implants and many more.</p></div></div>
+<div class="point-box"><div>✨</div><div><h3>Modern Dentistry With Human Touch</h3><p>Latest techniques + gentle handling + honest guidance. Modern setup, high-class sterilization.</p></div></div>
+<div class="point-box"><div>👨‍⚕️</div><div><h3>One Doctor, Complete Attention</h3><p>Dr. Jha meets you on every visit - from first check-up to final follow-up. Clear plan and honest cost before treatment.</p></div></div>
+<div class="point-box"><div>🤝</div><div><h3>Patient-Centric Approach</h3><p>No pressure, no confusion. Treatment planned around your teeth, budget and time. We first explain, then we treat.</p></div></div>
+<div class="point-box"><div>📋</div><div><h3>Education & Registration</h3><p><b>Education:</b> BDS - 2024, Rishiraj Dental College, Recognized by MPMSU, Jabalpur<br><b>Registration:</b> Regd. No: 11453/A<br><b>Expertise:</b> Painless RCT, Implants, Braces & Aligners, Smile Designing, Crown & Bridge, Wisdom Tooth, Kids Dentistry</p></div></div>
+<div class="card"><img src="clinic5.jpg" alt="Clinic Photo 5"><h3>Dr. Jha At Work</h3><p>One doctor, complete attention on every visit.</p><button class="btn" onclick="openBook('Consult Dr. Jha')">Consult Dr. Jha</button></div>
 </div>
 
 <!-- PAGE 3 TREATMENTS -->
@@ -175,9 +161,8 @@ footer a{color:#ffd700;text-decoration:none}
 <h2>Our Treatments - With Price - Click Any Treatment To Book</h2>
 <p>Click on any treatment card, a Pop Up will open. Fill details and confirm on WhatsApp.</p>
 <div class="grid" id="treatGrid"></div>
-
 <h2>Dental Implants - Complete Implant Solutions</h2>
-<div class="card"><img src="clinic4.jpg" alt="Dental Implants">
+<div class="card"><img src="clinic4.jpg" alt="Clinic Photo 4">
 <h3>Permanent Solution For Missing Teeth</h3>
 <div class="implant-box">
 <p><b>1. Single Tooth Implant</b> - For one missing tooth.</p>
@@ -190,9 +175,8 @@ footer a{color:#ffd700;text-decoration:none}
 <p><b>Price Note:</b> Price List is same as given by clinic. Dental Implant starts at Rs. 40,000 onwards.</p>
 <div class="price-tag">Dental Implant - Rs. 40,000 onwards</div><br>
 <button class="btn" onclick="openBook('Dental Implant - Rs. 40000 onwards')">Book For Implant</button></div>
-
 <h2>Do You Want Clear Aligners?</h2>
-<div class="card"><img src="clinic8.jpg" alt="Clear Aligners"><h3>Straighten Your Teeth Without Wires - US Based & Indian Brand Clear Aligners.</h3>
+<div class="card"><img src="clinic8.jpg" alt="Clinic Photo 8"><h3>Straighten Your Teeth Without Wires - US Based & Indian Brand Clear Aligners.</h3>
 <p>1. <b>Transparent</b> - Almost invisible<br>2. <b>Removable</b> - Eat, brush and clean easily<br>3. <b>Comfortable</b> - No wires, no cuts</p>
 <div class="price-tag">Clear Aligners - Rs. 1,25,000 onwards</div><br>
 <button class="btn" onclick="openBook('Clear Aligners - Rs. 125000 onwards')">Get My Free Aligner Consultation</button></div>
@@ -229,24 +213,26 @@ footer a{color:#ffd700;text-decoration:none}
 <tr><td>Composite Lamination (Per Tooth)</td><td>Rs. 3,000 onwards</td><td><button class="btn" onclick="openBook('Composite Lamination - Rs. 3000')">Book</button></td></tr>
 <tr><td>Smile Designing - Consultation</td><td>Free with Treatment</td><td><button class="btn" onclick="openBook('Smile Designing')">Book</button></td></tr>
 </table></div>
-<p class="small">* Prices as per Dr. Nand Lal Jha.</p>
 <button class="btn btn2" onclick="openBook('Best Quotation')">Get My Best Quotation on WhatsApp</button>
 </div>
 
-<!-- PAGE 5 GALLERY -->
+<!-- PAGE 5 GALLERY - CORRECTED - NO MISMATCH -->
 <div id="gallery" class="page">
-<h2>Our Clinic Gallery - All Clinic Images</h2>
+<h2>Our Clinic Gallery</h2>
+<p>All clinic photos - in correct order. Tap any photo to view.</p>
 <div class="grid">
-<div class="card"><img src="clinic1.jpg" alt="Clinic 1"><h3>Clinic 1 - Entrance - Outside View</h3></div>
-<div class="card"><img src="clinic2.jpg" alt="Clinic 2"><h3>Clinic 2 - Entrance - Evening View</h3></div>
-<div class="card"><img src="clinic3.jpg" alt="Clinic 3"><h3>Clinic 3 - Reception Area</h3></div>
-<div class="card"><img src="clinic4.jpg" alt="Clinic 4"><h3>Clinic 4 - Clinic Interior</h3></div>
-<div class="card"><img src="clinic5.jpg" alt="Clinic 5"><h3>Clinic 5 - Dr. Jha At Work</h3></div>
-<div class="card"><img src="clinic6.jpg" alt="Clinic 6"><h3>Clinic 6 - Sterilization Equipment</h3></div>
-<div class="card"><img src="clinic7.jpg" alt="Clinic 7"><h3>Clinic 7 - Treatment Setup</h3></div>
-<div class="card"><img src="clinic8.jpg" alt="Clinic 8"><h3>Clinic 8 - Clinic Interior View</h3></div>
-<div class="card"><img src="clinic9.jpg" alt="Clinic 9"><h3>Clinic 9 - How To Reach</h3></div>
-<div class="card"><img src="poster.jpg" alt="Clinic Poster"><h3>Poster - The Divine Dental</h3></div>
+<div class="card"><img src="clinic1.jpg" alt="Clinic Photo 1"><span class="gallery-tag">Photo 1 - clinic1.jpg</span><h3>The Divine Dental - Clinic Photo 1</h3><p>Our clinic - Sant Nagar, East of Kailash.</p></div>
+<div class="card"><img src="clinic2.jpg" alt="Clinic Photo 2"><span class="gallery-tag">Photo 2 - clinic2.jpg</span><h3>The Divine Dental - Clinic Photo 2</h3><p>Our clinic - Sant Nagar, East of Kailash.</p></div>
+<div class="card"><img src="clinic3.jpg" alt="Clinic Photo 3"><span class="gallery-tag">Photo 3 - clinic3.jpg</span><h3>The Divine Dental - Clinic Photo 3</h3><p>Our clinic - Sant Nagar, East of Kailash.</p></div>
+<div class="card"><img src="clinic4.jpg" alt="Clinic Photo 4"><span class="gallery-tag">Photo 4 - clinic4.jpg</span><h3>The Divine Dental - Clinic Photo 4</h3><p>Our clinic - Sant Nagar, East of Kailash.</p></div>
+<div class="card"><img src="clinic5.jpg" alt="Clinic Photo 5"><span class="gallery-tag">Photo 5 - clinic5.jpg</span><h3>The Divine Dental - Clinic Photo 5</h3><p>Our clinic - Sant Nagar, East of Kailash.</p></div>
+<div class="card"><img src="clinic6.jpg" alt="Clinic Photo 6"><span class="gallery-tag">Photo 6 - clinic6.jpg</span><h3>The Divine Dental - Clinic Photo 6</h3><p>Our clinic - Sant Nagar, East of Kailash.</p></div>
+<div class="card"><img src="clinic7.jpg" alt="Clinic Photo 7"><span class="gallery-tag">Photo 7 - clinic7.jpg</span><h3>The Divine Dental - Clinic Photo 7</h3><p>Our clinic - Sant Nagar, East of Kailash.</p></div>
+<div class="card"><img src="clinic8.jpg" alt="Clinic Photo 8"><span class="gallery-tag">Photo 8 - clinic8.jpg</span><h3>The Divine Dental - Clinic Photo 8</h3><p>Our clinic - Sant Nagar, East of Kailash.</p></div>
+<div class="card"><img src="clinic9.jpg" alt="Clinic Photo 9"><span class="gallery-tag">Photo 9 - clinic9.jpg</span><h3>The Divine Dental - Clinic Photo 9</h3><p>Our clinic - Sant Nagar, East of Kailash.</p></div>
+<div class="card"><img src="poster.jpg" alt="Clinic Poster"><span class="gallery-tag">Poster - poster.jpg</span><h3>The Divine Dental - Official Poster</h3><p>Our clinic poster.</p></div>
+<div class="card"><img src="doctor.jpg" alt="Doctor Photo"><span class="gallery-tag">Doctor - doctor.jpg</span><h3>Dr. Nand Lal Jha</h3><p>Founder & Chief Dental Surgeon.</p></div>
+<div class="card"><img src="logo.jpg" alt="Clinic Logo"><span class="gallery-tag">Logo - logo.jpg</span><h3>The Divine Dental - Logo</h3><p>Our official clinic logo.</p></div>
 </div>
 <h2>What Patients Say</h2>
 <div class="card review"><p>"I was very scared of root canal treatment. The doctor performed it so gently that I did not even realise when it was completed."</p><b>- Ramesh, Sant Nagar</b></div>
@@ -275,31 +261,22 @@ footer a{color:#ffd700;text-decoration:none}
 <div class="card"><h3>Dental Intern / Observer</h3><p>For BDS students / fresh graduates.<br><b>Stipend: As Per Experience</b></p><button class="btn btn2" onclick="openBook('Apply Intern')">Apply on WhatsApp</button></div>
 <div class="card"><h3>Consultant Dentist</h3><p>Visiting / Part-time / Full-time | BDS / MDS | Implant, Ortho, Endo, Pedo specialists.</p><button class="btn" onclick="openBook('Apply Consultant Dentist')">Apply as Consultant</button></div>
 <h2>Visit Us</h2>
-<div class="card"><img src="clinic1.jpg" alt="Visit Us - Clinic 1"><h3>424 Ground Floor, Sant Nagar, East of Kailash - 110065</h3><p>10 AM - 06 PM | 93111 31744 | 91556 27744</p>
+<div class="card"><img src="clinic1.jpg" alt="Visit Us - Clinic Photo 1"><h3>424 Ground Floor, Sant Nagar, East of Kailash - 110065</h3><p>10 AM - 06 PM | 93111 31744 | 91556 27744</p>
 <a class="btn" href="https://www.google.com/maps/search/?api=1&query=The+Divine+Dental+Sant+Nagar+East+of+Kailash">Open in Google Maps</a>
 <button class="btn btn2" onclick="openBook('Visit Booking')">Book Now</button></div>
 </div>
 
-<!-- PAGE 7 CONTACT US - NEW -->
+<!-- PAGE 7 CONTACT US -->
 <div id="contact" class="page">
 <h2>Contact Us - The Divine Dental</h2>
-<p>Reach us on any platform - we reply fast. Same transparency everywhere.</p>
-
+<p>Reach us on any platform - we reply fast.</p>
 <div class="contact-item"><div class="ic" style="background:#25D366">💬</div><div><h3>WhatsApp / Call</h3><p>93111 31744 | 91556 27744<br>10 AM - 06 PM, All Days</p><button class="btn btn2" onclick="openBook('WhatsApp Booking')">Chat On WhatsApp</button></div></div>
-
-<div class="contact-item"><div class="ic" style="background:#E1306C">📸</div><div><h3>Instagram</h3><p>Follow Us: @thedivinedental<br>Daily Smile Tips, Before-After, Reels</p><a class="btn" href="https://instagram.com/thedivinedental" target="_blank">Open Instagram</a></div></div>
-
-<div class="contact-item"><div class="ic" style="background:#1877F2">f</div><div><h3>Facebook</h3><p>Follow Us: The Divine Dental<br>Reviews, Updates, Offers</p><a class="btn" href="https://facebook.com/thedivinedental" target="_blank">Open Facebook</a></div></div>
-
-<div class="contact-item"><div class="ic" style="background:#FF0000">▶</div><div><h3>YouTube</h3><p>Watch: The Divine Dental - Dr. Nand Lal Jha<br>Treatment Videos, Patient Stories</p><a class="btn" href="https://youtube.com/@thedivinedental" target="_blank">Open YouTube</a></div></div>
-
-<div class="contact-item"><div class="ic" style="background:#4285F4">G</div><div><h3>Google Profile</h3><p>THE DIVINE DENTAL on Google<br>Read Reviews, Get Directions, Call Directly</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=The+Divine+Dental+Sant+Nagar+East+of+Kailash" target="_blank">Open Google Profile</a></div></div>
-
-<div class="contact-item"><div class="ic" style="background:#0a7a7a">✉️</div><div><h3>Email Us</h3><p><b>dentotrader@gmail.com</b><br>For Appointment, Career, Collaboration, Feedback - Mail us anytime, we reply within 24 hours.</p><a class="btn" href="mailto:dentotrader@gmail.com?subject=Appointment%20-%20The%20Divine%20Dental">Send Email</a></div></div>
-
-<div class="card"><img src="clinic9.jpg" alt="Clinic 9 - Visit"><h3>Visit Our Clinic</h3><p>424 Ground Floor, Sant Nagar, East of Kailash - 110065<br>10 AM - 06 PM | 93111 31744 | dentotrader@gmail.com</p>
-<button class="btn" onclick="openBook('Visit Booking')">Book Appointment</button>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&query=The+Divine+Dental+Sant+Nagar+East+of+Kailash">Open Maps</a></div>
+<div class="contact-item"><div class="ic" style="background:#E1306C">📸</div><div><h3>Instagram</h3><p>Follow Us: @thedivinedental</p><a class="btn" href="https://instagram.com/thedivinedental" target="_blank">Open Instagram</a></div></div>
+<div class="contact-item"><div class="ic" style="background:#1877F2">f</div><div><h3>Facebook</h3><p>Follow Us: The Divine Dental</p><a class="btn" href="https://facebook.com/thedivinedental" target="_blank">Open Facebook</a></div></div>
+<div class="contact-item"><div class="ic" style="background:#FF0000">▶</div><div><h3>YouTube</h3><p>Watch: The Divine Dental - Dr. Nand Lal Jha</p><a class="btn" href="https://youtube.com/@thedivinedental" target="_blank">Open YouTube</a></div></div>
+<div class="contact-item"><div class="ic" style="background:#4285F4">G</div><div><h3>Google Profile</h3><p>THE DIVINE DENTAL on Google</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=The+Divine+Dental+Sant+Nagar+East+of+Kailash" target="_blank">Open Google Profile</a></div></div>
+<div class="contact-item"><div class="ic" style="background:#0a7a7a">✉️</div><div><h3>Email Us</h3><p><b>dentotrader@gmail.com</b><br>For Appointment, Career, Collaboration, Feedback - we reply within 24 hours.</p><a class="btn" href="mailto:dentotrader@gmail.com?subject=Appointment%20-%20The%20Divine%20Dental">Send Email</a></div></div>
+<div class="card"><img src="clinic9.jpg" alt="Clinic Photo 9"><h3>Visit Our Clinic</h3><p>424 Ground Floor, Sant Nagar, East of Kailash - 110065<br>10 AM - 06 PM | 93111 31744 | dentotrader@gmail.com</p><button class="btn" onclick="openBook('Visit Booking')">Book Appointment</button></div>
 </div>
 
 <!-- PAGE 8 PRIVACY -->
@@ -310,8 +287,7 @@ footer a{color:#ffd700;text-decoration:none}
 <p><b>What we collect:</b> Name, Phone Number, Age, Treatment Concern. We do NOT collect Aadhaar, Bank Details, OTP or Password.</p>
 <p><b>How we use it:</b> Only to (a) Confirm appointment, (b) Remind about appointment, (c) Send treatment plan / quotation, (d) Follow-up after treatment.</p>
 <p><b>What we never do:</b> We never sell, rent or share your data for marketing.</p>
-<p><b>WhatsApp & Calls:</b> You can ask us to delete your details - WhatsApp 93111 31744 with "Delete My Data" or Email dentotrader@gmail.com.</p>
-<p><b>Children:</b> For patients below 18 years, details taken only from parent / guardian.</p></div>
+<p><b>WhatsApp & Calls:</b> You can ask us to delete your details - WhatsApp 93111 31744 with "Delete My Data" or Email dentotrader@gmail.com.</p></div>
 <div class="card"><h3>2. Terms & Conditions</h3>
 <p><b>1. Consultation:</b> Rs. 200 consultation is for check-up and advice only.</p>
 <p><b>2. Price:</b> Prices are starting prices. Final quotation confirmed before treatment.</p>
@@ -323,10 +299,9 @@ footer a{color:#ffd700;text-decoration:none}
 <div class="card"><h3>3. Disclaimer</h3><p>Website is for information only. Not a replacement for in-person check-up. For complaint / query: Dr. Nand Lal Jha - 93111 31744 | dentotrader@gmail.com</p></div>
 </div>
 
+<!-- FOOTER - ONLY LOGO -->
 <footer>
-<div class="foot-grid">
-<img src="logo.jpg" alt="Logo - Left Side Footer">
-<img src="doctor.jpg" alt="Dr. Nand Lal Jha" class="dr">
+<img src="logo.jpg" alt="The Divine Dental Logo - Footer">
 <div>
 <b>THE DIVINE DENTAL</b><br>
 आपका भरोसा, हमारा दायित्व | Your Trust, Our Responsibility.<br>
@@ -335,8 +310,6 @@ Dr. Nand Lal Jha - BDS, MPMSU | Regd. No: 11453/A<br>
 Email: dentotrader@gmail.com | Call: 93111 31744<br>
 THE DIVINE DENTAL on Google | Facebook | Instagram | YouTube | WhatsApp<br>
 © 2026 The Divine Dental. All Rights Reserved. | <a href="#" onclick="show('privacy');return false">Privacy & Policies</a>
-</div>
-<img src="clinic9.jpg" alt="Clinic 9 - Footer Clinic Image" style="width:90px;height:110px;border-radius:12px;object-fit:cover;border:3px solid var(--gold)">
 </div>
 </footer>
 
@@ -351,10 +324,6 @@ function show(id){
 }
 function openBook(treat){
  currentTreat = treat || "General Appointment";
- document.getElementById('bTreat').value = treat && document.querySelector('#bTreat option[value="'+treat+'"]') ? treat : document.getElementById('bTreat').options[0].text;
- // Set treatment dropdown text if matches
- let sel = document.getElementById('bTreat');
- for(let o of sel.options){ if(treat && treat.includes(o.text.split(' - ')[0])){ sel.value = o.text; break; } }
  document.getElementById('bookModal').classList.add('open');
 }
 function closeBook(){ document.getElementById('bookModal').classList.remove('open'); }
@@ -365,7 +334,7 @@ function confirmBook(){
  let d = document.getElementById('bDate').value;
  let m = document.getElementById('bMsg').value.trim();
  if(!n || !p){ alert('Please enter your Name and Phone Number'); return; }
- let msg = "Hello Doctor, I want to book an appointment at The Divine Dental.\nName: " + n + "\nPhone: " + p + "\nTreatment: " + t + (currentTreat && currentTreat!==t ? " ("+currentTreat+")" : "") + "\nDate: " + (d||"Flexible") + "\nMessage: " + (m||" - ");
+ let msg = "Hello Doctor, I want to book an appointment at The Divine Dental.\nName: " + n + "\nPhone: " + p + "\nTreatment: " + t + " ("+currentTreat+")\nDate: " + (d||"Flexible") + "\nMessage: " + (m||" - ");
  window.open('https://wa.me/919311131744?text=' + encodeURIComponent(msg), '_blank');
  closeBook();
 }
